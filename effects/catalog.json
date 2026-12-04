@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "count": 73,
-  "website": "https://tuneshape.kai-nex.com/",
+  "website": "https://tuneshape.orocoa.com/",
   "repository": "https://github.com/orocoa/TuneShape",
   "effects": [
     {
@@ -11,11 +11,11 @@
       "category": "控件",
       "description": "Button Press Feedback · Duration spring · 420 ms / bounce 0.25",
       "descriptionZh": "按钮按压反馈，使用时长型弹簧；420 ms / 回弹 0.25。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/basic-button",
+      "editor": "https://tuneshape.orocoa.com/#/effect/basic-button",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/basic-button",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/button-press/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/button-press/"
+        "zh": "https://tuneshape.orocoa.com/effects/button-press/",
+        "en": "https://tuneshape.orocoa.com/en/effects/button-press/"
       },
       "license": "MIT",
       "config": "examples/basic-button/config.json"
@@ -27,11 +27,11 @@
       "category": "控件",
       "description": "Hover Color Transition · 220 ms · Reprise",
       "descriptionZh": "悬停配色过渡 · 220 ms · Reprise",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/hover-invert",
+      "editor": "https://tuneshape.orocoa.com/#/effect/hover-invert",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/hover-invert",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/hover-invert/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/hover-invert/"
+        "zh": "https://tuneshape.orocoa.com/effects/hover-invert/",
+        "en": "https://tuneshape.orocoa.com/en/effects/hover-invert/"
       },
       "license": "MIT",
       "config": "examples/hover-invert/config.json"
@@ -43,11 +43,11 @@
       "category": "控件",
       "description": "A straight wheel with a crisp center, soft distant rows, inertial dragging and snap selection.",
       "descriptionZh": "直列滚轮，中心清晰，远处渐隐虚化；拖动后带惯性吸附到最近选项。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/coffee-selector",
+      "editor": "https://tuneshape.orocoa.com/#/effect/coffee-selector",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/coffee-selector",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/coffee-selector/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/coffee-selector/"
+        "zh": "https://tuneshape.orocoa.com/effects/coffee-selector/",
+        "en": "https://tuneshape.orocoa.com/en/effects/coffee-selector/"
       },
       "license": "MIT",
       "config": "examples/coffee-selector/config.json"
@@ -59,11 +59,11 @@
       "category": "控件",
       "description": "Glass Segmented Radio Control · 500 ms · Uiverse.io · chase2k25",
       "descriptionZh": "玻璃分段单选 · 500 ms · Uiverse.io · chase2k25",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/glass-radio",
+      "editor": "https://tuneshape.orocoa.com/#/effect/glass-radio",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/glass-radio",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/glass-radio/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/glass-radio/"
+        "zh": "https://tuneshape.orocoa.com/effects/glass-radio/",
+        "en": "https://tuneshape.orocoa.com/en/effects/glass-radio/"
       },
       "license": "MIT",
       "config": "examples/glass-radio/config.json"
@@ -75,11 +75,11 @@
       "category": "控件",
       "description": "Dropdown Menu · 400 ms · Ariadne",
       "descriptionZh": "下拉菜单 · 400 ms · Ariadne",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/dropdown",
+      "editor": "https://tuneshape.orocoa.com/#/effect/dropdown",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/dropdown",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/dropdown-menu/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/dropdown-menu/"
+        "zh": "https://tuneshape.orocoa.com/effects/dropdown-menu/",
+        "en": "https://tuneshape.orocoa.com/en/effects/dropdown-menu/"
       },
       "license": "MIT",
       "config": "examples/dropdown/config.json"
@@ -91,11 +91,11 @@
       "category": "容器",
       "description": "Folder · 640 ms · Ariadne",
       "descriptionZh": "文件夹 · 640 ms · Ariadne",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/folder",
+      "editor": "https://tuneshape.orocoa.com/#/effect/folder",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/folder",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/folder/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/folder/"
+        "zh": "https://tuneshape.orocoa.com/effects/folder/",
+        "en": "https://tuneshape.orocoa.com/en/effects/folder/"
       },
       "license": "MIT",
       "config": "examples/folder/config.json"
@@ -107,11 +107,11 @@
       "category": "容器",
       "description": "A frosted flap tilts forward as document cards fan out and lift.",
       "descriptionZh": "磨砂翻盖向前倾斜，文件卡片错峰扇开并抬起。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/glass-folder",
+      "editor": "https://tuneshape.orocoa.com/#/effect/glass-folder",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/glass-folder",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/glass-folder/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/glass-folder/"
+        "zh": "https://tuneshape.orocoa.com/effects/glass-folder/",
+        "en": "https://tuneshape.orocoa.com/en/effects/glass-folder/"
       },
       "license": "MIT",
       "config": "examples/glass-folder/config.json"
@@ -123,11 +123,11 @@
       "category": "导航",
       "description": "Hover the current chapter pill to open navigation, then click a chapter to jump.",
       "descriptionZh": "圆环跟随真实阅读进度，悬停胶囊自动展开，点击章节定位。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/scroll-progress",
+      "editor": "https://tuneshape.orocoa.com/#/effect/scroll-progress",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/scroll-progress",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/scroll-progress/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/scroll-progress/"
+        "zh": "https://tuneshape.orocoa.com/effects/scroll-progress/",
+        "en": "https://tuneshape.orocoa.com/en/effects/scroll-progress/"
       },
       "license": "MIT",
       "config": "examples/scroll-progress/config.json"
@@ -139,11 +139,11 @@
       "category": "导航",
       "description": "A fine hooked rail marks selection while a neutral rail follows hover or focus.",
       "descriptionZh": "细钩线标记当前项，灰色轨道跟随悬停与焦点。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/hook-sidebar",
+      "editor": "https://tuneshape.orocoa.com/#/effect/hook-sidebar",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/hook-sidebar",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/hook-sidebar/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/hook-sidebar/"
+        "zh": "https://tuneshape.orocoa.com/effects/hook-sidebar/",
+        "en": "https://tuneshape.orocoa.com/en/effects/hook-sidebar/"
       },
       "license": "MIT",
       "config": "examples/hook-sidebar/config.json"
@@ -155,11 +155,11 @@
       "category": "导航",
       "description": "A reading rail with a paper plane that follows the current section.",
       "descriptionZh": "纸飞机沿层级轨道跟随阅读进度，经过的路径与节点逐步填实。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/rail-toc",
+      "editor": "https://tuneshape.orocoa.com/#/effect/rail-toc",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/rail-toc",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/rail-toc/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/rail-toc/"
+        "zh": "https://tuneshape.orocoa.com/effects/rail-toc/",
+        "en": "https://tuneshape.orocoa.com/en/effects/rail-toc/"
       },
       "license": "MIT",
       "config": "examples/rail-toc/config.json"
@@ -171,11 +171,11 @@
       "category": "容器",
       "description": "Card Expansion · 540 ms · Ariadne",
       "descriptionZh": "卡片展开 · 540 ms · Ariadne",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/card-morph",
+      "editor": "https://tuneshape.orocoa.com/#/effect/card-morph",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/card-morph",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/card-expand/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/card-expand/"
+        "zh": "https://tuneshape.orocoa.com/effects/card-expand/",
+        "en": "https://tuneshape.orocoa.com/en/effects/card-expand/"
       },
       "license": "MIT",
       "config": "examples/card-morph/config.json"
@@ -187,11 +187,11 @@
       "category": "文字",
       "description": "Reveal text at a fixed typing rate with a blinking block cursor.",
       "descriptionZh": "文字按固定速度逐字打出，末尾光标按时间闪烁。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/typewriter-text",
+      "editor": "https://tuneshape.orocoa.com/#/effect/typewriter-text",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/typewriter-text",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/typewriter-text/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/typewriter-text/"
+        "zh": "https://tuneshape.orocoa.com/effects/typewriter-text/",
+        "en": "https://tuneshape.orocoa.com/en/effects/typewriter-text/"
       },
       "license": "MIT",
       "config": "examples/typewriter-text/config.json"
@@ -203,11 +203,11 @@
       "category": "文字",
       "description": "Characters fade in, drift upward and sharpen individually.",
       "descriptionZh": "文字逐字从轻微上移与柔焦中变得清晰。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/soft-blur-in",
+      "editor": "https://tuneshape.orocoa.com/#/effect/soft-blur-in",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/soft-blur-in",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/soft-blur-in/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/soft-blur-in/"
+        "zh": "https://tuneshape.orocoa.com/effects/soft-blur-in/",
+        "en": "https://tuneshape.orocoa.com/en/effects/soft-blur-in/"
       },
       "license": "MIT",
       "config": "examples/soft-blur-in/config.json"
@@ -219,11 +219,11 @@
       "category": "文字",
       "description": "Words enter from above and form a growing stack that stays centered.",
       "descriptionZh": "词语从上方依次落下，整组位置随词数调整并始终居中。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/short-slide-down",
+      "editor": "https://tuneshape.orocoa.com/#/effect/short-slide-down",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/short-slide-down",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/short-slide-down/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/short-slide-down/"
+        "zh": "https://tuneshape.orocoa.com/effects/short-slide-down/",
+        "en": "https://tuneshape.orocoa.com/en/effects/short-slide-down/"
       },
       "license": "MIT",
       "config": "examples/short-slide-down/config.json"
@@ -235,11 +235,11 @@
       "category": "文字",
       "description": "Words enter from the right and push existing words into a centered phrase.",
       "descriptionZh": "词语从右侧进入，推挤已有文字，逐步组成居中的完整短句。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/kinetic-center-build",
+      "editor": "https://tuneshape.orocoa.com/#/effect/kinetic-center-build",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/kinetic-center-build",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/kinetic-center-build/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/kinetic-center-build/"
+        "zh": "https://tuneshape.orocoa.com/effects/kinetic-center-build/",
+        "en": "https://tuneshape.orocoa.com/en/effects/kinetic-center-build/"
       },
       "license": "MIT",
       "config": "examples/kinetic-center-build/config.json"
@@ -251,11 +251,11 @@
       "category": "文字",
       "description": "Letters rise into view before an inline period falls, stretches and bounces twice.",
       "descriptionZh": "字母上升入场，句点从上方落下并以拉伸、压扁和两次回弹收尾。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/period-drop",
+      "editor": "https://tuneshape.orocoa.com/#/effect/period-drop",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/period-drop",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/period-drop/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/period-drop/"
+        "zh": "https://tuneshape.orocoa.com/effects/period-drop/",
+        "en": "https://tuneshape.orocoa.com/en/effects/period-drop/"
       },
       "license": "MIT",
       "config": "examples/period-drop/config.json"
@@ -267,11 +267,11 @@
       "category": "文字",
       "description": "Trace actual glyph contours, then reveal their fill from bottom to top.",
       "descriptionZh": "沿真实字形轮廓逐字描绘，再由下往上填充字面。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/outline-trace",
+      "editor": "https://tuneshape.orocoa.com/#/effect/outline-trace",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/outline-trace",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/outline-trace/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/outline-trace/"
+        "zh": "https://tuneshape.orocoa.com/effects/outline-trace/",
+        "en": "https://tuneshape.orocoa.com/en/effects/outline-trace/"
       },
       "license": "MIT",
       "config": "examples/outline-trace/config.json"
@@ -283,11 +283,11 @@
       "category": "文字",
       "description": "Metric guides, contour anchors and Bezier handles show how a glyph is constructed.",
       "descriptionZh": "显示度量线、轮廓锚点和贝塞尔手柄，字形从线段构建为曲线。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/glyph-anatomy",
+      "editor": "https://tuneshape.orocoa.com/#/effect/glyph-anatomy",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/glyph-anatomy",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/glyph-anatomy/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/glyph-anatomy/"
+        "zh": "https://tuneshape.orocoa.com/effects/glyph-anatomy/",
+        "en": "https://tuneshape.orocoa.com/en/effects/glyph-anatomy/"
       },
       "license": "MIT",
       "config": "examples/glyph-anatomy/config.json"
@@ -299,11 +299,11 @@
       "category": "文字",
       "description": "Encrypted Text · editable content and live parameters",
       "descriptionZh": "逐字解码 · 可编辑内容与实时参数",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/encrypted-text",
+      "editor": "https://tuneshape.orocoa.com/#/effect/encrypted-text",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/encrypted-text",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/encrypted-text/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/encrypted-text/"
+        "zh": "https://tuneshape.orocoa.com/effects/encrypted-text/",
+        "en": "https://tuneshape.orocoa.com/en/effects/encrypted-text/"
       },
       "license": "MIT",
       "config": "examples/encrypted-text/config.json"
@@ -315,11 +315,11 @@
       "category": "输入",
       "description": "Gooey Input · editable content and live parameters",
       "descriptionZh": "黏性搜索输入 · 可编辑内容与实时参数",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/gooey-input",
+      "editor": "https://tuneshape.orocoa.com/#/effect/gooey-input",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/gooey-input",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/gooey-input/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/gooey-input/"
+        "zh": "https://tuneshape.orocoa.com/effects/gooey-input/",
+        "en": "https://tuneshape.orocoa.com/en/effects/gooey-input/"
       },
       "license": "MIT",
       "config": "examples/gooey-input/config.json"
@@ -331,11 +331,11 @@
       "category": "文字",
       "description": "Flip Words · editable content and live parameters",
       "descriptionZh": "词语翻替 · 可编辑内容与实时参数",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/flip-words",
+      "editor": "https://tuneshape.orocoa.com/#/effect/flip-words",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/flip-words",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/flip-words/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/flip-words/"
+        "zh": "https://tuneshape.orocoa.com/effects/flip-words/",
+        "en": "https://tuneshape.orocoa.com/en/effects/flip-words/"
       },
       "license": "MIT",
       "config": "examples/flip-words/config.json"
@@ -347,11 +347,11 @@
       "category": "画廊",
       "description": "A fixed image card with a liquid edge reveal, local refraction and bottom arrow / capsule navigation.",
       "descriptionZh": "固定卡片中的图片从侧边展开液态覆盖，通过底部箭头或胶囊分页切换。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/liquid-carousel",
+      "editor": "https://tuneshape.orocoa.com/#/effect/liquid-carousel",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/liquid-carousel",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/liquid-carousel/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/liquid-carousel/"
+        "zh": "https://tuneshape.orocoa.com/effects/liquid-carousel/",
+        "en": "https://tuneshape.orocoa.com/en/effects/liquid-carousel/"
       },
       "license": "MIT",
       "config": "examples/liquid-carousel/config.json"
@@ -363,11 +363,11 @@
       "category": "容器",
       "description": "A compact duration input that springs apart to edit and joins on confirmation.",
       "descriptionZh": "紧凑的时长输入，点击后弹开编辑，确认后重新合拢。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/duration-picker",
+      "editor": "https://tuneshape.orocoa.com/#/effect/duration-picker",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/duration-picker",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/duration-picker/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/duration-picker/"
+        "zh": "https://tuneshape.orocoa.com/effects/duration-picker/",
+        "en": "https://tuneshape.orocoa.com/en/effects/duration-picker/"
       },
       "license": "MIT",
       "config": "examples/duration-picker/config.json"
@@ -379,11 +379,11 @@
       "category": "控件",
       "description": "Independent native checkboxes with a soft fill and checkmark transition.",
       "descriptionZh": "可独立勾选的偏好列表，方框填色与勾号柔和过渡。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/rounded-checks",
+      "editor": "https://tuneshape.orocoa.com/#/effect/rounded-checks",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/rounded-checks",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/rounded-checks/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/rounded-checks/"
+        "zh": "https://tuneshape.orocoa.com/effects/rounded-checks/",
+        "en": "https://tuneshape.orocoa.com/en/effects/rounded-checks/"
       },
       "license": "MIT",
       "config": "examples/rounded-checks/config.json"
@@ -395,11 +395,11 @@
       "category": "导航",
       "description": "Page Navigation · 400 ms · Ariadne",
       "descriptionZh": "页面导航 · 400 ms · Ariadne",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/mini-sidebar",
+      "editor": "https://tuneshape.orocoa.com/#/effect/mini-sidebar",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/mini-sidebar",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/mini-sidebar/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/mini-sidebar/"
+        "zh": "https://tuneshape.orocoa.com/effects/mini-sidebar/",
+        "en": "https://tuneshape.orocoa.com/en/effects/mini-sidebar/"
       },
       "license": "MIT",
       "config": "examples/mini-sidebar/config.json"
@@ -411,11 +411,11 @@
       "category": "文字",
       "description": "Staggered Character Reveal · 1160 ms · 个人网站",
       "descriptionZh": "文字逐字上移揭示 · 1160 ms · 个人网站",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/text-rise",
+      "editor": "https://tuneshape.orocoa.com/#/effect/text-rise",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/text-rise",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/text-rise/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/text-rise/"
+        "zh": "https://tuneshape.orocoa.com/effects/text-rise/",
+        "en": "https://tuneshape.orocoa.com/en/effects/text-rise/"
       },
       "license": "MIT",
       "config": "examples/text-rise/config.json"
@@ -427,11 +427,11 @@
       "category": "文字",
       "description": "Local Text Scramble and Recovery · 200 ms · 个人网站",
       "descriptionZh": "局部字符扰动与恢复 · 200 ms · 个人网站",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/text-scramble",
+      "editor": "https://tuneshape.orocoa.com/#/effect/text-scramble",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/text-scramble",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/text-scramble/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/text-scramble/"
+        "zh": "https://tuneshape.orocoa.com/effects/text-scramble/",
+        "en": "https://tuneshape.orocoa.com/en/effects/text-scramble/"
       },
       "license": "MIT",
       "config": "examples/text-scramble/config.json"
@@ -443,11 +443,11 @@
       "category": "文字",
       "description": "Glyph Decode Wall · 2600 ms · 原创实现",
       "descriptionZh": "文字解码墙 · 2600 ms · 原创实现",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/glyph-wall",
+      "editor": "https://tuneshape.orocoa.com/#/effect/glyph-wall",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/glyph-wall",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/glyph-wall/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/glyph-wall/"
+        "zh": "https://tuneshape.orocoa.com/effects/glyph-wall/",
+        "en": "https://tuneshape.orocoa.com/en/effects/glyph-wall/"
       },
       "license": "MIT",
       "config": "examples/glyph-wall/config.json"
@@ -459,11 +459,11 @@
       "category": "文字",
       "description": "Inline words reveal a floating image that follows the pointer.",
       "descriptionZh": "文字悬停时浮出图片，随指针轻微偏移和倾斜。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/hover-preview",
+      "editor": "https://tuneshape.orocoa.com/#/effect/hover-preview",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/hover-preview",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/hover-preview/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/hover-preview/"
+        "zh": "https://tuneshape.orocoa.com/effects/hover-preview/",
+        "en": "https://tuneshape.orocoa.com/en/effects/hover-preview/"
       },
       "license": "MIT",
       "config": "examples/hover-preview/config.json"
@@ -475,11 +475,11 @@
       "category": "画廊",
       "description": "A fan of album sleeves, with records that slide out and spin.",
       "descriptionZh": "唱片封套沿扇形展开，悬停探出黑胶，点击后抽出旋转。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/album-rail",
+      "editor": "https://tuneshape.orocoa.com/#/effect/album-rail",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/album-rail",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/album-rail/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/album-rail/"
+        "zh": "https://tuneshape.orocoa.com/effects/album-rail/",
+        "en": "https://tuneshape.orocoa.com/en/effects/album-rail/"
       },
       "license": "MIT",
       "config": "examples/album-rail/config.json"
@@ -491,11 +491,11 @@
       "category": "画廊",
       "description": "A rotating ring of cards opens into a navigable arc.",
       "descriptionZh": "旋转的卡片圆环，点击后展开为可切换的弧形。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/orbit-reel",
+      "editor": "https://tuneshape.orocoa.com/#/effect/orbit-reel",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/orbit-reel",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/orbit-reel/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/orbit-reel/"
+        "zh": "https://tuneshape.orocoa.com/effects/orbit-reel/",
+        "en": "https://tuneshape.orocoa.com/en/effects/orbit-reel/"
       },
       "license": "MIT",
       "config": "examples/orbit-reel/config.json"
@@ -507,11 +507,11 @@
       "category": "画廊",
       "description": "Elastic image slices with pointer magnification and click-to-open images.",
       "descriptionZh": "窄幅图像随指针联动放大，点击弹性展开为完整画面。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/elastic-reel",
+      "editor": "https://tuneshape.orocoa.com/#/effect/elastic-reel",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/elastic-reel",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/elastic-reel/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/elastic-reel/"
+        "zh": "https://tuneshape.orocoa.com/effects/elastic-reel/",
+        "en": "https://tuneshape.orocoa.com/en/effects/elastic-reel/"
       },
       "license": "MIT",
       "config": "examples/elastic-reel/config.json"
@@ -523,11 +523,11 @@
       "category": "加载",
       "description": "Staggered Loading Dots · 1200 ms · Ariadne",
       "descriptionZh": "三点交错跳动 · 1200 ms · Ariadne",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/dots",
+      "editor": "https://tuneshape.orocoa.com/#/effect/dots",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/dots",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/dots/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/dots/"
+        "zh": "https://tuneshape.orocoa.com/effects/dots/",
+        "en": "https://tuneshape.orocoa.com/en/effects/dots/"
       },
       "license": "MIT",
       "config": "examples/dots/config.json"
@@ -539,11 +539,11 @@
       "category": "加载",
       "description": "Finger Tapping · 1200 ms · Uiverse.io · Pradeepsaranbishnoi",
       "descriptionZh": "手指敲击 · 1200 ms · Uiverse.io · Pradeepsaranbishnoi",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/finger-tap",
+      "editor": "https://tuneshape.orocoa.com/#/effect/finger-tap",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/finger-tap",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/finger-tap/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/finger-tap/"
+        "zh": "https://tuneshape.orocoa.com/effects/finger-tap/",
+        "en": "https://tuneshape.orocoa.com/en/effects/finger-tap/"
       },
       "license": "MIT",
       "config": "examples/finger-tap/config.json"
@@ -555,11 +555,11 @@
       "category": "加载",
       "description": "Typewriter · 3000 ms · Uiverse.io · Nawsome",
       "descriptionZh": "打字机 · 3000 ms · Uiverse.io · Nawsome",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/typewriter",
+      "editor": "https://tuneshape.orocoa.com/#/effect/typewriter",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/typewriter",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/typewriter/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/typewriter/"
+        "zh": "https://tuneshape.orocoa.com/effects/typewriter/",
+        "en": "https://tuneshape.orocoa.com/en/effects/typewriter/"
       },
       "license": "MIT",
       "config": "examples/typewriter/config.json"
@@ -571,11 +571,11 @@
       "category": "加载",
       "description": "Yin Yang Loader · 3000 ms · Uiverse.io · fthisilak",
       "descriptionZh": "太极加载 · 3000 ms · Uiverse.io · fthisilak",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/yin-yang",
+      "editor": "https://tuneshape.orocoa.com/#/effect/yin-yang",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/yin-yang",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/yin-yang/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/yin-yang/"
+        "zh": "https://tuneshape.orocoa.com/effects/yin-yang/",
+        "en": "https://tuneshape.orocoa.com/en/effects/yin-yang/"
       },
       "license": "MIT",
       "config": "examples/yin-yang/config.json"
@@ -587,11 +587,11 @@
       "category": "加载",
       "description": "Pulse Scale and Ripple · 1300 ms · Ariadne",
       "descriptionZh": "脉冲缩放与扩散 · 1300 ms · Ariadne",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/pulse",
+      "editor": "https://tuneshape.orocoa.com/#/effect/pulse",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/pulse",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/pulse/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/pulse/"
+        "zh": "https://tuneshape.orocoa.com/effects/pulse/",
+        "en": "https://tuneshape.orocoa.com/en/effects/pulse/"
       },
       "license": "MIT",
       "config": "examples/pulse/config.json"
@@ -603,11 +603,11 @@
       "category": "背景",
       "description": "Six noise layers and paper grain create the layered wash of the original watercolor.",
       "descriptionZh": "六层噪声与纸面细颗粒叠成流动水彩，保留首版的多层晕染。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/watercolor-original",
+      "editor": "https://tuneshape.orocoa.com/#/effect/watercolor-original",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/watercolor-original",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/watercolor-original/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/watercolor-original/"
+        "zh": "https://tuneshape.orocoa.com/effects/watercolor-original/",
+        "en": "https://tuneshape.orocoa.com/en/effects/watercolor-original/"
       },
       "license": "MIT",
       "config": "examples/watercolor-original/config.json"
@@ -619,11 +619,11 @@
       "category": "背景",
       "description": "Six gradient-noise layers create fine watercolor bands that blend through a double warp field.",
       "descriptionZh": "六层渐变噪声带来更细密的水彩纹理，流动色带沿双重扭曲场交融。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/watercolor-flow",
+      "editor": "https://tuneshape.orocoa.com/#/effect/watercolor-flow",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/watercolor-flow",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/watercolor-flow/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/watercolor-flow/"
+        "zh": "https://tuneshape.orocoa.com/effects/watercolor-flow/",
+        "en": "https://tuneshape.orocoa.com/en/effects/watercolor-flow/"
       },
       "license": "MIT",
       "config": "examples/watercolor-flow/config.json"
@@ -635,11 +635,11 @@
       "category": "背景",
       "description": "Top-down sharks and small fish drawn on a configurable character grid.",
       "descriptionZh": "俯视游动的鲨鱼与小鱼，以可调密度的字符网格构成动态背景。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/ascii-sharks",
+      "editor": "https://tuneshape.orocoa.com/#/effect/ascii-sharks",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/ascii-sharks",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/ascii-sharks/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/ascii-sharks/"
+        "zh": "https://tuneshape.orocoa.com/effects/ascii-sharks/",
+        "en": "https://tuneshape.orocoa.com/en/effects/ascii-sharks/"
       },
       "license": "MIT",
       "config": "examples/ascii-sharks/config.json"
@@ -651,11 +651,11 @@
       "category": "背景",
       "description": "An original ocean of particles with rolling swells and click ripples.",
       "descriptionZh": "粒子构成连续起伏的海面，可移动指针涌浪、点击叠加涟漪。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/particle-tide",
+      "editor": "https://tuneshape.orocoa.com/#/effect/particle-tide",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/particle-tide",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/particle-tide/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/particle-tide/"
+        "zh": "https://tuneshape.orocoa.com/effects/particle-tide/",
+        "en": "https://tuneshape.orocoa.com/en/effects/particle-tide/"
       },
       "license": "MIT",
       "config": "examples/particle-tide/config.json"
@@ -667,11 +667,11 @@
       "category": "输入",
       "description": "A tactile chromatic button with projected reflections, whole-material colour flow and native interactions.",
       "descriptionZh": "带球面反射、整体换色与真实按钮交互的流彩材质。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/chromatic-button",
+      "editor": "https://tuneshape.orocoa.com/#/effect/chromatic-button",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/chromatic-button",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/chromatic-button/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/chromatic-button/"
+        "zh": "https://tuneshape.orocoa.com/effects/chromatic-button/",
+        "en": "https://tuneshape.orocoa.com/en/effects/chromatic-button/"
       },
       "license": "MIT",
       "config": "examples/chromatic-button/config.json"
@@ -683,11 +683,11 @@
       "category": "文字",
       "description": "A droplet forms a refractive glass tile, then its glass and rings dissolve into the resting logo on the shared #f1f1f1 gray surface.",
       "descriptionZh": "液滴聚合成折射玻璃图标，玻璃与波纹消退后保留正常大小的 Logo；默认使用统一的 #f1f1f1 灰色画布。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/liquid-glass-logo",
+      "editor": "https://tuneshape.orocoa.com/#/effect/liquid-glass-logo",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/liquid-glass-logo",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/liquid-glass-logo/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/liquid-glass-logo/"
+        "zh": "https://tuneshape.orocoa.com/effects/liquid-glass-logo/",
+        "en": "https://tuneshape.orocoa.com/en/effects/liquid-glass-logo/"
       },
       "license": "MIT",
       "config": "examples/liquid-glass-logo/config.json"
@@ -699,11 +699,11 @@
       "category": "控件",
       "description": "A gray circular mark and three-row status tooltip expand through a gooey SVG filter.",
       "descriptionZh": "灰色圆形标志与三行状态气泡通过 SVG 黏连滤镜展开和收合。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-46",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-46",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-46",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-46/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-46/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-46/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-46/"
       },
       "license": "MIT",
       "config": "examples/skiper-46/config.json"
@@ -715,11 +715,11 @@
       "category": "控件",
       "description": "Three vertically stacked icons share a clipped tooltip that follows hover and keyboard focus.",
       "descriptionZh": "三枚竖向图标共享一个裁切提示层，提示随悬停和键盘聚焦滑动。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-98",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-98",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-98",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-98/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-98/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-98/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-98/"
       },
       "license": "MIT",
       "config": "examples/skiper-98/config.json"
@@ -731,11 +731,11 @@
       "category": "输入",
       "description": "A compact search trigger morphs into a grouped command panel with filtering, arrow-key selection and Escape.",
       "descriptionZh": "紧凑搜索入口变形成分组命令面板，可搜索、方向键选择、Esc 收起。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-92",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-92",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-92",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-92/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-92/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-92/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-92/"
       },
       "license": "MIT",
       "config": "examples/skiper-92/config.json"
@@ -747,11 +747,11 @@
       "category": "控件",
       "description": "A portrait video with an elastic scrubber, hover time marker and animated playback feedback.",
       "descriptionZh": "竖屏视频配合可拉伸进度条、悬停时间标记与播放反馈。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-91",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-91",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-91",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-91/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-91/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-91/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-91/"
       },
       "license": "MIT",
       "config": "examples/skiper-91/config.json"
@@ -763,11 +763,11 @@
       "category": "输入",
       "description": "A multiline composer with attachments, Search, DeepMind and model selection. Submission stays in the local demo.",
       "descriptionZh": "带附件、搜索、DeepMind 和模型选择的多行输入；提交内容只保存在当前演示。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-81",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-81",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-81",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-81/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-81/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-81/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-81/"
       },
       "license": "MIT",
       "config": "examples/skiper-81/config.json"
@@ -779,11 +779,11 @@
       "category": "输入",
       "description": "Recognizes @yt, @google and @notion, expands integration cards and sends them with local messages.",
       "descriptionZh": "识别 @yt、@google、@notion，展开集成卡片并随消息发送；保持本地演示。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-83",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-83",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-83",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-83/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-83/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-83/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-83/"
       },
       "license": "MIT",
       "config": "examples/skiper-83/config.json"
@@ -795,11 +795,11 @@
       "category": "控件",
       "description": "A gray icon toolbar with a shared moving tooltip and keyboard hints.",
       "descriptionZh": "灰色胶囊图标栏，共享气泡跟随悬停项目并显示快捷键。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-43",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-43",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-43",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-43/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-43/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-43/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-43/"
       },
       "license": "MIT",
       "config": "examples/skiper-43/config.json"
@@ -811,11 +811,11 @@
       "category": "输入",
       "description": "An underlined input whose text disintegrates into particles when submitted.",
       "descriptionZh": "极简下划线输入框，提交时文字从右向左化为粒子消散。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-56",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-56",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-56",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-56/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-56/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-56/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-56/"
       },
       "license": "MIT",
       "config": "examples/skiper-56/config.json"
@@ -827,11 +827,11 @@
       "category": "画廊",
       "description": "Pan an endless image canvas in any direction, or switch to the original multi-column scroll parallax.",
       "descriptionZh": "图片在可四向拖拽的无限画布中循环排列，也可切回原版多列滚动视差。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-30",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-30",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-30",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-30/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-30/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-30/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-30/"
       },
       "license": "MIT",
       "config": "examples/skiper-30/config.json"
@@ -843,11 +843,11 @@
       "category": "画廊",
       "description": "The next image rises while the current card shrinks and rotates; scrolling reverses the stack.",
       "descriptionZh": "后张图片从底部进入，前张同步缩小并倾斜，滚动可反向回看。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-17",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-17",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-17",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-17/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-17/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-17/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-17/"
       },
       "license": "MIT",
       "config": "examples/skiper-17/config.json"
@@ -859,11 +859,11 @@
       "category": "画廊",
       "description": "Cards pin one by one; earlier layers shrink and retain a stepped edge.",
       "descriptionZh": "卡片逐张停驻并露出堆叠边缘，前层随整体滚动逐渐缩小。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-16",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-16",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-16",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-16/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-16/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-16/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-16/"
       },
       "license": "MIT",
       "config": "examples/skiper-16/config.json"
@@ -875,11 +875,11 @@
       "category": "文字",
       "description": "Text advances on a tilted 3D plane, with perspective widening the nearer lines.",
       "descriptionZh": "文字沿固定三维倾角向上推进，透视投影让近处字形向两侧展开。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/skiper-28",
+      "editor": "https://tuneshape.orocoa.com/#/effect/skiper-28",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/skiper-28",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/skiper-28/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/skiper-28/"
+        "zh": "https://tuneshape.orocoa.com/effects/skiper-28/",
+        "en": "https://tuneshape.orocoa.com/en/effects/skiper-28/"
       },
       "license": "MIT",
       "config": "examples/skiper-28/config.json"
@@ -891,11 +891,11 @@
       "category": "导航",
       "description": "An icon dock that reveals each label with a sliding highlight on hover or focus.",
       "descriptionZh": "悬停或聚焦图标时，菜单项横向展开，文字与浅色底同步滑入。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/expanding-menu",
+      "editor": "https://tuneshape.orocoa.com/#/effect/expanding-menu",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/expanding-menu",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/expanding-menu/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/expanding-menu/"
+        "zh": "https://tuneshape.orocoa.com/effects/expanding-menu/",
+        "en": "https://tuneshape.orocoa.com/en/effects/expanding-menu/"
       },
       "license": "MIT",
       "config": "examples/expanding-menu/config.json"
@@ -907,11 +907,11 @@
       "category": "画廊",
       "description": "A ribbon of images winding through three-dimensional space, with overview and ride cameras.",
       "descriptionZh": "图片沿三维曲线串成图带，镜头在全貌与穿行之间切换。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/depth-ribbon",
+      "editor": "https://tuneshape.orocoa.com/#/effect/depth-ribbon",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/depth-ribbon",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/depth-ribbon/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/depth-ribbon/"
+        "zh": "https://tuneshape.orocoa.com/effects/depth-ribbon/",
+        "en": "https://tuneshape.orocoa.com/en/effects/depth-ribbon/"
       },
       "license": "MIT",
       "config": "examples/depth-ribbon/config.json"
@@ -923,11 +923,11 @@
       "category": "画廊",
       "description": "A tiled image tunnel with continuous travel, pointer look and photos that open out of the walls.",
       "descriptionZh": "沿铺满图片的隧道穿行，视角跟随指针，图片从墙面展开。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/passage-gallery",
+      "editor": "https://tuneshape.orocoa.com/#/effect/passage-gallery",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/passage-gallery",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/passage-gallery/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/passage-gallery/"
+        "zh": "https://tuneshape.orocoa.com/effects/passage-gallery/",
+        "en": "https://tuneshape.orocoa.com/en/effects/passage-gallery/"
       },
       "license": "MIT",
       "config": "examples/passage-gallery/config.json"
@@ -939,11 +939,11 @@
       "category": "控件",
       "description": "A translucent pill with a moving rim, reflective sweep and a tilted press.",
       "descriptionZh": "透明胶囊按钮，带移动描边、反光扫动与按压倾转。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/glass-generate",
+      "editor": "https://tuneshape.orocoa.com/#/effect/glass-generate",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/glass-generate",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/glass-generate/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/glass-generate/"
+        "zh": "https://tuneshape.orocoa.com/effects/glass-generate/",
+        "en": "https://tuneshape.orocoa.com/en/effects/glass-generate/"
       },
       "license": "MIT",
       "config": "examples/glass-generate/config.json"
@@ -955,11 +955,11 @@
       "category": "容器",
       "description": "A gradient profile card with fifteen tilt zones and a waving hand.",
       "descriptionZh": "三色渐变个人卡片，随 15 个感应区域倾斜并挥手。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/waving-card",
+      "editor": "https://tuneshape.orocoa.com/#/effect/waving-card",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/waving-card",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/waving-card/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/waving-card/"
+        "zh": "https://tuneshape.orocoa.com/effects/waving-card/",
+        "en": "https://tuneshape.orocoa.com/en/effects/waving-card/"
       },
       "license": "MIT",
       "config": "examples/waving-card/config.json"
@@ -971,11 +971,11 @@
       "category": "画廊",
       "description": "Two arms bring image panels into place, assembling the picture from top to bottom.",
       "descriptionZh": "两侧机械臂搬运图片分块，从上到下拼接成完整画面。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/reelfolio-rig",
+      "editor": "https://tuneshape.orocoa.com/#/effect/reelfolio-rig",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/reelfolio-rig",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/reelfolio-rig/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/reelfolio-rig/"
+        "zh": "https://tuneshape.orocoa.com/effects/reelfolio-rig/",
+        "en": "https://tuneshape.orocoa.com/en/effects/reelfolio-rig/"
       },
       "license": "MIT",
       "config": "examples/reelfolio-rig/config.json"
@@ -987,11 +987,11 @@
       "category": "画廊",
       "description": "The front card takes the back slot while the others step forward.",
       "descriptionZh": "前卡直接退到后层，其余卡片沿固定斜向槽位前移。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-card-swap",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-card-swap",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-card-swap",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-card-swap/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-card-swap/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-card-swap/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-card-swap/"
       },
       "license": "MIT",
       "config": "examples/bencho-card-swap/config.json"
@@ -1003,11 +1003,11 @@
       "category": "控件",
       "description": "A bar slider leaves a rising wake behind a fast drag.",
       "descriptionZh": "无滑块的细条数值轨道，快速滑过的条留下弹起尾波。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-wake-slider",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-wake-slider",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-wake-slider",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-wake-slider/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-wake-slider/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-wake-slider/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-wake-slider/"
       },
       "license": "MIT",
       "config": "examples/bencho-wake-slider/config.json"
@@ -1019,11 +1019,11 @@
       "category": "画廊",
       "description": "A flexible divider and its matching image mask follow the same curve.",
       "descriptionZh": "分割线随拖动弯曲，图片裁切使用同一条曲线。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-image-compare",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-image-compare",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-image-compare",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-image-compare/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-image-compare/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-image-compare/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-image-compare/"
       },
       "license": "MIT",
       "config": "examples/bencho-image-compare/config.json"
@@ -1035,11 +1035,11 @@
       "category": "输入",
       "description": "The label lifts into a measured notch in the outline on focus.",
       "descriptionZh": "聚焦时标签逐字抬升，描边从标签中间向两边让出缺口。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-label-input",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-label-input",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-label-input",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-label-input/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-label-input/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-label-input/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-label-input/"
       },
       "license": "MIT",
       "config": "examples/bencho-label-input/config.json"
@@ -1051,11 +1051,11 @@
       "category": "画廊",
       "description": "Cards float on a continuous ring, with independent drag, settle and inward tilt.",
       "descriptionZh": "图片沿连续转盘前后交错，拖动、惯性归位与下压倾斜各自独立。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-carousel",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-carousel",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-carousel",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-carousel/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-carousel/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-carousel/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-carousel/"
       },
       "license": "MIT",
       "config": "examples/bencho-carousel/config.json"
@@ -1067,11 +1067,11 @@
       "category": "输入",
       "description": "Files tuck into a progress pill; oversized files bounce back.",
       "descriptionZh": "文件被吸入上传框，进度胶囊完成后回到待机；过大文件会弹回。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-upload-dropzone",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-upload-dropzone",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-upload-dropzone",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-upload-dropzone/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-upload-dropzone/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-upload-dropzone/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-upload-dropzone/"
       },
       "license": "MIT",
       "config": "examples/bencho-upload-dropzone/config.json"
@@ -1083,11 +1083,11 @@
       "category": "控件",
       "description": "Reach the end to unfurl the confirmation pill; partial drags spring back.",
       "descriptionZh": "滑块到达终点后向左舒展成确认胶囊，未完成时弹回。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-slide-confirm",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-slide-confirm",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-slide-confirm",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-slide-confirm/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-slide-confirm/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-slide-confirm/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-slide-confirm/"
       },
       "license": "MIT",
       "config": "examples/bencho-slide-confirm/config.json"
@@ -1099,11 +1099,11 @@
       "category": "画廊",
       "description": "One image morphs between three crops with equal-area endpoints.",
       "descriptionZh": "同一张图片在三种等面积比例之间以弹簧形变切换。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-aspect",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-aspect",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-aspect",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-aspect/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-aspect/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-aspect/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-aspect/"
       },
       "license": "MIT",
       "config": "examples/bencho-aspect/config.json"
@@ -1115,11 +1115,11 @@
       "category": "导航",
       "description": "A pill presses inward, then opens into a centered creation menu.",
       "descriptionZh": "创建按钮先轻压，再从中心展开成菜单，选择后收回。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-liq-create",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-liq-create",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-liq-create",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-liq-create/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-liq-create/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-liq-create/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-liq-create/"
       },
       "license": "MIT",
       "config": "examples/bencho-liq-create/config.json"
@@ -1131,11 +1131,11 @@
       "category": "容器",
       "description": "Eyes follow your pointer inside a soft shape; click to make it speak.",
       "descriptionZh": "柔软立体形状里的双眼追随指针，点击后逐字说话。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-eye-tracker",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-eye-tracker",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-eye-tracker",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-eye-tracker/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-eye-tracker/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-eye-tracker/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-eye-tracker/"
       },
       "license": "MIT",
       "config": "examples/bencho-eye-tracker/config.json"
@@ -1147,11 +1147,11 @@
       "category": "加载",
       "description": "Category usage forms a bar or dot field, with reversible compaction.",
       "descriptionZh": "类别用量组成条形或点阵；压缩与撤销带来数字和图形联动。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/bencho-context-meter",
+      "editor": "https://tuneshape.orocoa.com/#/effect/bencho-context-meter",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/bencho-context-meter",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/bencho-context-meter/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/bencho-context-meter/"
+        "zh": "https://tuneshape.orocoa.com/effects/bencho-context-meter/",
+        "en": "https://tuneshape.orocoa.com/en/effects/bencho-context-meter/"
       },
       "license": "MIT",
       "config": "examples/bencho-context-meter/config.json"
@@ -1163,11 +1163,11 @@
       "category": "画廊",
       "description": "Independent rigid cards turn on opposing side pivots, with a narrow projected gap and soft light.",
       "descriptionZh": "两张独立刚性卡片沿各自边轴翻转，以连续窄缝和柔光完成交接。",
-      "editor": "https://tuneshape.kai-nex.com/#/effect/page-turn-cards",
+      "editor": "https://tuneshape.orocoa.com/#/effect/page-turn-cards",
       "source": "https://github.com/orocoa/TuneShape/tree/main/effects/examples/page-turn-cards",
       "documentation": {
-        "zh": "https://tuneshape.kai-nex.com/effects/page-turn-cards/",
-        "en": "https://tuneshape.kai-nex.com/en/effects/page-turn-cards/"
+        "zh": "https://tuneshape.orocoa.com/effects/page-turn-cards/",
+        "en": "https://tuneshape.orocoa.com/en/effects/page-turn-cards/"
       },
       "license": "MIT",
       "config": "examples/page-turn-cards/config.json"

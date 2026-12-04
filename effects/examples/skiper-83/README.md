@@ -4,7 +4,7 @@
 
 Recognizes @yt, @google and @notion, expands integration cards and sends them with local messages.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-83) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-83/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-83) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-83/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

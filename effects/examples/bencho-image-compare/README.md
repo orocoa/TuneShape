@@ -4,7 +4,7 @@
 
 A flexible divider and its matching image mask follow the same curve.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-image-compare) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-image-compare/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-image-compare) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-image-compare/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

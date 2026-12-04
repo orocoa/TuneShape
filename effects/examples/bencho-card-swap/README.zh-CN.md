@@ -4,7 +4,7 @@
 
 前卡直接退到后层，其余卡片沿固定斜向槽位前移。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-card-swap) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-card-swap/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-card-swap) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-card-swap/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

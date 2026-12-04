@@ -4,7 +4,7 @@
 
 三色渐变个人卡片，随 15 个感应区域倾斜并挥手。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/waving-card) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/waving-card/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/waving-card) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/waving-card/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

@@ -4,7 +4,7 @@
 
 A compact search trigger morphs into a grouped command panel with filtering, arrow-key selection and Escape.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-92) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-92/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-92) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-92/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

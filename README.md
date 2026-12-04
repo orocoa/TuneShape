@@ -6,11 +6,11 @@
 
 TuneShape is a browser tool for designers and developers to try UI effects and adjust how they look and behave. Browse the catalog, compare your changes with the preset, then export the configuration or copy an implementation prompt. The interface is available in English and Chinese.
 
-### [Open TuneShape in your browser →](https://tuneshape.kai-nex.com/)
+### [Open TuneShape in your browser →](https://tuneshape.orocoa.com/)
 
 **Live demo · Browse → Tune → Export**
 
-[![Live TuneShape workflow with Chinese and English captions: browse the catalog, change a glass folder's color and size, preview the result, and export JSON](docs/readme-workflow-bilingual-30fps.gif)](https://tuneshape.kai-nex.com/)
+[![Live TuneShape workflow with Chinese and English captions: browse the catalog, change a glass folder's color and size, preview the result, and export JSON](docs/readme-workflow-bilingual-30fps.gif)](https://tuneshape.orocoa.com/)
 
 *About 15 seconds, recorded from the live website. The example adjusts Glass Folder's color, size, and card spread, then exports its current configuration.*
 
@@ -22,7 +22,7 @@ TuneShape is a browser tool for designers and developers to try UI effects and a
 
 ## Explore the collection
 
-[![TuneShape online editor: selected UI effects, a before-and-after preview, and parameter controls](docs/readme-overview-en.png)](https://tuneshape.kai-nex.com/)
+[![TuneShape online editor: selected UI effects, a before-and-after preview, and parameter controls](docs/readme-overview-en.png)](https://tuneshape.orocoa.com/)
 
 *The overview shows the online editor. The local examples included in this repository are described below.*
 
@@ -39,13 +39,13 @@ The editor supports pointer, keyboard, and touch interactions, with reduced-moti
 
 Export JSON before refreshing or leaving the page: effect parameters are kept for the current page session. Playback progress and observation speed are tool state rather than saved effect settings.
 
-**[Try your own settings on TuneShape →](https://tuneshape.kai-nex.com/)**
+**[Try your own settings on TuneShape →](https://tuneshape.orocoa.com/)**
 
 ## About this repository
 
 Source update: [v1.2.0 release notes](docs/releases/v1.2.0.md) — 21 additional runnable examples, 73 matching configurations and bilingual guides, and native-interaction and eye-tracker demo fixes.
 
-**Rendering source for all 73 effects in the visible catalog is public.** Each includes a default configuration, runnable page, and English/Chinese documentation. [Run the examples](effects/README.md) · [Machine-readable catalog](effects/catalog.json) · [Effect guides](https://tuneshape.kai-nex.com/en/effects/)
+**Rendering source for all 73 effects in the visible catalog is public.** Each includes a default configuration, runnable page, and English/Chinese documentation. [Run the examples](effects/README.md) · [Machine-readable catalog](effects/catalog.json) · [Effect guides](https://tuneshape.orocoa.com/en/effects/)
 
 ```sh
 git clone https://github.com/orocoa/TuneShape.git

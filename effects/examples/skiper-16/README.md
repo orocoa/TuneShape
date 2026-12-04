@@ -4,7 +4,7 @@
 
 Cards pin one by one; earlier layers shrink and retain a stepped edge.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-16) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-16/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-16) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-16/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

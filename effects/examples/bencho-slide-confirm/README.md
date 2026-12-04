@@ -4,7 +4,7 @@
 
 Reach the end to unfurl the confirmation pill; partial drags spring back.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-slide-confirm) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-slide-confirm/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-slide-confirm) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-slide-confirm/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

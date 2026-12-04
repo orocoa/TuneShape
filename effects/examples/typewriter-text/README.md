@@ -4,7 +4,7 @@
 
 Reveal text at a fixed typing rate with a blinking block cursor.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/typewriter-text) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/typewriter-text/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/typewriter-text) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/typewriter-text/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

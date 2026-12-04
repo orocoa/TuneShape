@@ -4,7 +4,7 @@
 
 Independent rigid cards turn on opposing side pivots, with a narrow projected gap and soft light.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/page-turn-cards) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/page-turn-cards/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/page-turn-cards) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/page-turn-cards/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

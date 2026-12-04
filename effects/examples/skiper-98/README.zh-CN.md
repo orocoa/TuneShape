@@ -4,7 +4,7 @@
 
 三枚竖向图标共享一个裁切提示层，提示随悬停和键盘聚焦滑动。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-98) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-98/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-98) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-98/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

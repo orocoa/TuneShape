@@ -4,7 +4,7 @@
 
 包含当前可见目录的 73 个动效。每项均包含默认配置、可运行入口与中英文说明，共享此目录内的公开渲染源码。
 
-[在线编辑器](https://tuneshape.kai-nex.com/)
+[在线编辑器](https://tuneshape.orocoa.com/)
 
 ```sh
 cd effects

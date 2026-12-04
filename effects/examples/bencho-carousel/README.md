@@ -4,7 +4,7 @@
 
 Cards float on a continuous ring, with independent drag, settle and inward tilt.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-carousel) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-carousel/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-carousel) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-carousel/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

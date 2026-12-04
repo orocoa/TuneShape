@@ -4,7 +4,7 @@
 
 Words enter from the right and push existing words into a centered phrase.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/kinetic-center-build) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/kinetic-center-build/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/kinetic-center-build) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/kinetic-center-build/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

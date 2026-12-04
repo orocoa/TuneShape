@@ -4,7 +4,7 @@
 
 A translucent pill with a moving rim, reflective sweep and a tilted press.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/glass-generate) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/glass-generate/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/glass-generate) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/glass-generate/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

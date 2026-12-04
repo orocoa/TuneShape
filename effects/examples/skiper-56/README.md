@@ -4,7 +4,7 @@
 
 An underlined input whose text disintegrates into particles when submitted.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-56) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-56/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-56) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-56/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

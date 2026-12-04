@@ -4,7 +4,7 @@
 
 A droplet forms a refractive glass tile, then its glass and rings dissolve into the resting logo on the shared #f1f1f1 gray surface.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/liquid-glass-logo) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/liquid-glass-logo/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/liquid-glass-logo) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/liquid-glass-logo/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

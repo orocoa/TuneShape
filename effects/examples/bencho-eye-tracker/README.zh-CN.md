@@ -4,7 +4,7 @@
 
 柔软立体形状里的双眼追随指针，点击后逐字说话。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-eye-tracker) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-eye-tracker/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-eye-tracker) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-eye-tracker/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

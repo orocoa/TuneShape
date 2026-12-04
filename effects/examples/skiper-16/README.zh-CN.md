@@ -4,7 +4,7 @@
 
 卡片逐张停驻并露出堆叠边缘，前层随整体滚动逐渐缩小。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-16) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-16/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-16) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-16/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

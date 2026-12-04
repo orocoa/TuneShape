@@ -4,7 +4,7 @@
 
 聚焦时标签逐字抬升，描边从标签中间向两边让出缺口。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-label-input) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-label-input/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-label-input) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-label-input/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

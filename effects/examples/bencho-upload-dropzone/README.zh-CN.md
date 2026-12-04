@@ -4,7 +4,7 @@
 
 文件被吸入上传框，进度胶囊完成后回到待机；过大文件会弹回。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-upload-dropzone) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-upload-dropzone/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-upload-dropzone) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-upload-dropzone/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

@@ -4,7 +4,7 @@
 
 图片在可四向拖拽的无限画布中循环排列，也可切回原版多列滚动视差。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-30) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-30/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-30) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-30/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

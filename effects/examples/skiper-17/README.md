@@ -4,7 +4,7 @@
 
 The next image rises while the current card shrinks and rotates; scrolling reverses the stack.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-17) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-17/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-17) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-17/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

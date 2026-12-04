@@ -4,7 +4,7 @@
 
 液滴聚合成折射玻璃图标，玻璃与波纹消退后保留正常大小的 Logo；默认使用统一的 #f1f1f1 灰色画布。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/liquid-glass-logo) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/liquid-glass-logo/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/liquid-glass-logo) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/liquid-glass-logo/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

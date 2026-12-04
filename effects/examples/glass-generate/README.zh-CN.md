@@ -4,7 +4,7 @@
 
 透明胶囊按钮，带移动描边、反光扫动与按压倾转。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/glass-generate) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/glass-generate/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/glass-generate) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/glass-generate/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

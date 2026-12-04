@@ -4,7 +4,7 @@
 
 灰色胶囊图标栏，共享气泡跟随悬停项目并显示快捷键。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-43) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-43/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-43) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-43/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

@@ -4,7 +4,7 @@
 
 六层噪声与纸面细颗粒叠成流动水彩，保留首版的多层晕染。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/watercolor-original) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/watercolor-original/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/watercolor-original) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/watercolor-original/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

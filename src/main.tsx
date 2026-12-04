@@ -15,7 +15,7 @@ function Examples(){
  const select=(component:ComponentKind)=>{const next=defaultConfig(component);setConfig(next);setDraft(JSON.stringify(next,null,2));setError('')};
  return <main>
   <h1>TuneShape · Basic motion examples</h1>
-  <p>Button press feedback. The complete online editor is available at <a href="https://tuneshape.kai-nex.com/">tuneshape.kai-nex.com</a>.</p>
+  <p>Button press feedback. The complete online editor is available at <a href="https://tuneshape.orocoa.com/">tuneshape.orocoa.com</a>.</p>
   <nav aria-label="Examples">{(['button'] as const).map(kind=><button key={kind} aria-pressed={config.component===kind} onClick={()=>select(kind)}>{kind}</button>)}</nav>
   <div className="example-toolbar"><button onClick={playback.toggle}>{playback.playing?'Pause':'Play'}</button><span role="status">{reduced?'Reduced motion: instant transitions':'Pointer and keyboard supported'}</span></div>
   <section className="after" aria-label="Interactive example"><Preview key={config.component} config={config} label="after" speed={1} reduced={reduced} replay={playback.command.seq} paused={playback.paused} onRunningChange={playback.report}/></section>

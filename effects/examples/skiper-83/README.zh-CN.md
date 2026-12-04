@@ -4,7 +4,7 @@
 
 识别 @yt、@google、@notion，展开集成卡片并随消息发送；保持本地演示。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-83) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-83/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-83) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-83/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

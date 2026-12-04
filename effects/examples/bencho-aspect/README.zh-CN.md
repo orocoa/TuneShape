@@ -4,7 +4,7 @@
 
 同一张图片在三种等面积比例之间以弹簧形变切换。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-aspect) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-aspect/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-aspect) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-aspect/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

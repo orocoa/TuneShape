@@ -4,7 +4,7 @@
 
 All 73 effects in the maintained visible catalog. Each includes a default configuration, runnable entry point, and English/Chinese documentation, using the shared public renderer in this directory.
 
-[Online editor](https://tuneshape.kai-nex.com/)
+[Online editor](https://tuneshape.orocoa.com/)
 
 ```sh
 cd effects

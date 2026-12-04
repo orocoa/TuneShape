@@ -4,7 +4,7 @@
 
 沿铺满图片的隧道穿行，视角跟随指针，图片从墙面展开。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/passage-gallery) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/passage-gallery/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/passage-gallery) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/passage-gallery/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

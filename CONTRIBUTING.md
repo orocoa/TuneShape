@@ -1,6 +1,6 @@
 # Contributing to TuneShape
 
-[Project documentation](README.md) · [中文项目文档](README.zh-CN.md) · [Website](https://tuneshape.kai-nex.com/)
+[Project documentation](README.md) · [中文项目文档](README.zh-CN.md) · [Website](https://tuneshape.orocoa.com/)
 
 Thank you for helping improve the public examples. Issues and pull requests may be written in English or Chinese.
 

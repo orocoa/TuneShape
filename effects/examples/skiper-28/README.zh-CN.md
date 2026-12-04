@@ -4,7 +4,7 @@
 
 文字沿固定三维倾角向上推进，透视投影让近处字形向两侧展开。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-28) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-28/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-28) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-28/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

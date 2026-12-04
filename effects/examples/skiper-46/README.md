@@ -4,7 +4,7 @@
 
 A gray circular mark and three-row status tooltip expand through a gooey SVG filter.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-46) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-46/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-46) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-46/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

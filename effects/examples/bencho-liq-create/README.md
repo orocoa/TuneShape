@@ -4,7 +4,7 @@
 
 A pill presses inward, then opens into a centered creation menu.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-liq-create) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-liq-create/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-liq-create) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-liq-create/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

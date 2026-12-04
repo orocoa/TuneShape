@@ -4,7 +4,7 @@
 
 A gradient profile card with fifteen tilt zones and a waving hand.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/waving-card) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/waving-card/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/waving-card) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/waving-card/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

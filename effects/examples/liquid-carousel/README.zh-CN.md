@@ -4,7 +4,7 @@
 
 固定卡片中的图片从侧边展开液态覆盖，通过底部箭头或胶囊分页切换。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/liquid-carousel) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/liquid-carousel/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/liquid-carousel) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/liquid-carousel/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

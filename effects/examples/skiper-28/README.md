@@ -4,7 +4,7 @@
 
 Text advances on a tilted 3D plane, with perspective widening the nearer lines.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-28) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-28/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-28) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-28/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

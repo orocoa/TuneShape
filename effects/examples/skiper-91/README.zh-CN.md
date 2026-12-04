@@ -4,7 +4,7 @@
 
 竖屏视频配合可拉伸进度条、悬停时间标记与播放反馈。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-91) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-91/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-91) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-91/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

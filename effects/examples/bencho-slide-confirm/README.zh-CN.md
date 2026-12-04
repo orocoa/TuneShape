@@ -4,7 +4,7 @@
 
 滑块到达终点后向左舒展成确认胶囊，未完成时弹回。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-slide-confirm) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-slide-confirm/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-slide-confirm) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-slide-confirm/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

@@ -4,7 +4,7 @@
 
 A ribbon of images winding through three-dimensional space, with overview and ride cameras.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/depth-ribbon) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/depth-ribbon/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/depth-ribbon) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/depth-ribbon/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

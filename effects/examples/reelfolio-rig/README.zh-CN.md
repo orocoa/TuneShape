@@ -4,7 +4,7 @@
 
 两侧机械臂搬运图片分块，从上到下拼接成完整画面。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/reelfolio-rig) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/reelfolio-rig/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/reelfolio-rig) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/reelfolio-rig/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

@@ -4,7 +4,7 @@
 
 Three vertically stacked icons share a clipped tooltip that follows hover and keyboard focus.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-98) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-98/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-98) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-98/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

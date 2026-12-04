@@ -4,7 +4,7 @@
 
 创建按钮先轻压，再从中心展开成菜单，选择后收回。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-liq-create) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-liq-create/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-liq-create) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-liq-create/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

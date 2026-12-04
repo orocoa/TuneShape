@@ -4,7 +4,7 @@
 
 类别用量组成条形或点阵；压缩与撤销带来数字和图形联动。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-context-meter) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-context-meter/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-context-meter) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-context-meter/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

@@ -4,7 +4,7 @@
 
 六层渐变噪声带来更细密的水彩纹理，流动色带沿双重扭曲场交融。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/watercolor-flow) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/watercolor-flow/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/watercolor-flow) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/watercolor-flow/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

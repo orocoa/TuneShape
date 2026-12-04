@@ -4,7 +4,7 @@
 
 The front card takes the back slot while the others step forward.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-card-swap) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-card-swap/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-card-swap) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-card-swap/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

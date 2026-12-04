@@ -4,7 +4,7 @@
 
 悬停或聚焦图标时，菜单项横向展开，文字与浅色底同步滑入。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/expanding-menu) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/expanding-menu/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/expanding-menu) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/expanding-menu/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

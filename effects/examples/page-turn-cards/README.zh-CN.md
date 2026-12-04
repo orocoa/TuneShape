@@ -4,7 +4,7 @@
 
 两张独立刚性卡片沿各自边轴翻转，以连续窄缝和柔光完成交接。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/page-turn-cards) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/page-turn-cards/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/page-turn-cards) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/page-turn-cards/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

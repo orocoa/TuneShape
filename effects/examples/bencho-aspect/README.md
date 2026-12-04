@@ -4,7 +4,7 @@
 
 One image morphs between three crops with equal-area endpoints.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-aspect) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-aspect/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-aspect) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-aspect/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

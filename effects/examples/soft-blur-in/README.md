@@ -4,7 +4,7 @@
 
 Characters fade in, drift upward and sharpen individually.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/soft-blur-in) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/soft-blur-in/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/soft-blur-in) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/soft-blur-in/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

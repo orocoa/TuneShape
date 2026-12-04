@@ -6,11 +6,11 @@
 
 TuneShape，中文名「随形」，是面向设计师与开发者的 UI 动效网页工具。浏览目录，调整效果的外观与交互，对照预设查看变化，再导出配置，或复制实现 Prompt。界面支持中文和英文。
 
-### [打开 TuneShape 网页，直接体验 →](https://tuneshape.kai-nex.com/)
+### [打开 TuneShape 网页，直接体验 →](https://tuneshape.orocoa.com/)
 
 **操作动图 · 浏览 → 调整 → 导出**
 
-[![TuneShape 真实网页操作，中英双语字幕：浏览目录，修改磨砂文件夹的配色和尺寸，查看效果，再导出 JSON](docs/readme-workflow-bilingual-30fps.gif)](https://tuneshape.kai-nex.com/)
+[![TuneShape 真实网页操作，中英双语字幕：浏览目录，修改磨砂文件夹的配色和尺寸，查看效果，再导出 JSON](docs/readme-workflow-bilingual-30fps.gif)](https://tuneshape.orocoa.com/)
 
 *约 15 秒，录自真实网页。以磨砂文件夹演示配色、尺寸和卡片展开范围的调整，以及当前配置的导出。*
 
@@ -22,7 +22,7 @@ TuneShape，中文名「随形」，是面向设计师与开发者的 UI 动效�
 
 ## 动效与调参总览
 
-[![TuneShape 在线编辑器：精选 UI 动效、调整前后预览与参数面板](docs/readme-overview-zh.png)](https://tuneshape.kai-nex.com/)
+[![TuneShape 在线编辑器：精选 UI 动效、调整前后预览与参数面板](docs/readme-overview-zh.png)](https://tuneshape.orocoa.com/)
 
 *总览图展示在线编辑器。本仓库包含的本地示例见下方说明。*
 
@@ -39,13 +39,13 @@ TuneShape，中文名「随形」，是面向设计师与开发者的 UI 动效�
 
 刷新或离开页面前，请导出 JSON：动效参数仅保留在当前页面会话中。播放进度与观察倍速属于工具状态，不会写入动效配置。
 
-**[到 TuneShape，试试自己的参数 →](https://tuneshape.kai-nex.com/)**
+**[到 TuneShape，试试自己的参数 →](https://tuneshape.orocoa.com/)**
 
 ## 关于本仓库
 
 本次源码更新：[v1.2.0 更新说明](docs/releases/v1.2.0.md) — 新增 21 个可运行示例，补齐 73 项配置与双语说明，并同步原生交互和眼睛跟随演示修复。
 
-当前可见目录中的 **73 个动效渲染源码均已公开**，每项提供默认配置、可运行页面和中英文说明。[运行全部示例](effects/README.zh-CN.md) · [机器可读清单](effects/catalog.json) · [动效说明](https://tuneshape.kai-nex.com/effects/)
+当前可见目录中的 **73 个动效渲染源码均已公开**，每项提供默认配置、可运行页面和中英文说明。[运行全部示例](effects/README.zh-CN.md) · [机器可读清单](effects/catalog.json) · [动效说明](https://tuneshape.orocoa.com/effects/)
 
 ```sh
 git clone https://github.com/orocoa/TuneShape.git

@@ -4,7 +4,7 @@
 
 Metric guides, contour anchors and Bezier handles show how a glyph is constructed.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/glyph-anatomy) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/glyph-anatomy/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/glyph-anatomy) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/glyph-anatomy/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

@@ -4,7 +4,7 @@
 
 Two arms bring image panels into place, assembling the picture from top to bottom.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/reelfolio-rig) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/reelfolio-rig/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/reelfolio-rig) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/reelfolio-rig/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

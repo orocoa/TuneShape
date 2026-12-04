@@ -4,7 +4,7 @@
 
 An icon dock that reveals each label with a sliding highlight on hover or focus.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/expanding-menu) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/expanding-menu/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/expanding-menu) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/expanding-menu/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

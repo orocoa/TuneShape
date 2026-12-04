@@ -4,7 +4,7 @@
 
 Category usage forms a bar or dot field, with reversible compaction.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-context-meter) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-context-meter/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-context-meter) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-context-meter/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

@@ -4,7 +4,7 @@
 
 Eyes follow your pointer inside a soft shape; click to make it speak.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/bencho-eye-tracker) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/bencho-eye-tracker/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/bencho-eye-tracker) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/bencho-eye-tracker/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

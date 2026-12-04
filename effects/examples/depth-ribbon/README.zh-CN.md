@@ -4,7 +4,7 @@
 
 图片沿三维曲线串成图带，镜头在全貌与穿行之间切换。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/depth-ribbon) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/depth-ribbon/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/depth-ribbon) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/depth-ribbon/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

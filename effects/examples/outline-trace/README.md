@@ -4,7 +4,7 @@
 
 Trace actual glyph contours, then reveal their fill from bottom to top.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/outline-trace) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/outline-trace/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/outline-trace) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/outline-trace/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

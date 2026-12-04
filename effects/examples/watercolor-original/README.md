@@ -4,7 +4,7 @@
 
 Six noise layers and paper grain create the layered wash of the original watercolor.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/watercolor-original) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/watercolor-original/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/watercolor-original) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/watercolor-original/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

@@ -4,7 +4,7 @@
 
 灰色圆形标志与三行状态气泡通过 SVG 黏连滤镜展开和收合。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-46) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-46/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-46) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-46/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

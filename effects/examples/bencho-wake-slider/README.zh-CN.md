@@ -4,7 +4,7 @@
 
 无滑块的细条数值轨道，快速滑过的条留下弹起尾波。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-wake-slider) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-wake-slider/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-wake-slider) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-wake-slider/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

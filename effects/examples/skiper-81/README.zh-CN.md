@@ -4,7 +4,7 @@
 
 带附件、搜索、DeepMind 和模型选择的多行输入；提交内容只保存在当前演示。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/skiper-81) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/skiper-81/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/skiper-81) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/skiper-81/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 

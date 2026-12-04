@@ -4,7 +4,7 @@
 
 Six gradient-noise layers create fine watercolor bands that blend through a double warp field.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/watercolor-flow) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/watercolor-flow/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/watercolor-flow) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/watercolor-flow/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

@@ -4,7 +4,7 @@
 
 A gray icon toolbar with a shared moving tooltip and keyboard hints.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/skiper-43) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/skiper-43/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/skiper-43) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/skiper-43/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

@@ -4,7 +4,7 @@
 
 A tactile chromatic button with projected reflections, whole-material colour flow and native interactions.
 
-[Open this effect in the editor](https://tuneshape.kai-nex.com/#/effect/chromatic-button) · [Effect guide and default parameters](https://tuneshape.kai-nex.com/en/effects/chromatic-button/) · [All open-source effects](../../README.md)
+[Open this effect in the editor](https://tuneshape.orocoa.com/#/effect/chromatic-button) · [Effect guide and default parameters](https://tuneshape.orocoa.com/en/effects/chromatic-button/) · [All open-source effects](../../README.md)
 
 ## Run locally
 

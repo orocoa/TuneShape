@@ -4,7 +4,7 @@
 
 分割线随拖动弯曲，图片裁切使用同一条曲线。
 
-[在线调整此动效](https://tuneshape.kai-nex.com/#/effect/bencho-image-compare) · [动效说明与默认参数](https://tuneshape.kai-nex.com/effects/bencho-image-compare/) · [全部开源动效](../../README.zh-CN.md)
+[在线调整此动效](https://tuneshape.orocoa.com/#/effect/bencho-image-compare) · [动效说明与默认参数](https://tuneshape.orocoa.com/effects/bencho-image-compare/) · [全部开源动效](../../README.zh-CN.md)
 
 ## 本地运行
 
