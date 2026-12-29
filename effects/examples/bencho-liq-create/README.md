@@ -32,7 +32,7 @@ Start from the configured appearance. File completion and confirmation briefly h
 
 ## Repeated input and interruption
 
-Manual input cancels pending demonstrations. Pause freezes current state and resume continues. Leaving releases gestures; destroy clears clocks, listeners and sound.
+Manual input cancels pending demonstrations. Pause freezes current state and resume continues. Leaving releases gestures; destroy clears clocks and listeners.
 
 ## Motion notes 5
 
@@ -49,10 +49,6 @@ Automatic demonstrations and eye motion stop; dragging, selection and keyboard c
 ## Motion notes 8
 
 Current files, progress, confirmation, menu selection, gaze and compacted state stay temporary. Only content and Customize settings are exported.
-
-## Motion notes 9
-
-Trusted-input sounds on, volume 35%; automatic demonstrations stay silent.
 
 ## Source, configuration, and license
 

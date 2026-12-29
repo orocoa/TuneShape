@@ -1,4 +1,4 @@
-# Vercel 图标提示栏 · Vercel Tooltip
+# 图标提示栏 · Icon Toolbar Tooltip
 
 [English](README.md) · **简体中文**
 

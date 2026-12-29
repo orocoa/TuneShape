@@ -694,7 +694,7 @@
     },
     {
       "id": "skiper-46",
-      "name": "Next.js Gooey Menu",
+      "name": "Gooey Status Menu",
       "nameZh": "黏连状态菜单",
       "category": "控件",
       "description": "A gray circular mark and three-row status tooltip expand through a gooey SVG filter.",
@@ -726,7 +726,7 @@
     },
     {
       "id": "skiper-92",
-      "name": "Vercel Command Search",
+      "name": "Morphing Command Search",
       "nameZh": "变形命令搜索",
       "category": "输入",
       "description": "A compact search trigger morphs into a grouped command panel with filtering, arrow-key selection and Escape.",
@@ -790,8 +790,8 @@
     },
     {
       "id": "skiper-43",
-      "name": "Vercel Tooltip",
-      "nameZh": "Vercel 图标提示栏",
+      "name": "Icon Toolbar Tooltip",
+      "nameZh": "图标提示栏",
       "category": "控件",
       "description": "A gray icon toolbar with a shared moving tooltip and keyboard hints.",
       "descriptionZh": "灰色胶囊图标栏，共享气泡跟随悬停项目并显示快捷键。",
@@ -806,7 +806,7 @@
     },
     {
       "id": "skiper-56",
-      "name": "Devouring Details Sign In",
+      "name": "Particle Dissolve Input",
       "nameZh": "粒子消散输入",
       "category": "输入",
       "description": "An underlined input whose text disintegrates into particles when submitted.",
@@ -822,7 +822,7 @@
     },
     {
       "id": "skiper-30",
-      "name": "Oliver Parallax",
+      "name": "Multi-column Parallax Gallery",
       "nameZh": "多列视差画廊",
       "category": "画廊",
       "description": "Pan an endless image canvas in any direction, or switch to the original multi-column scroll parallax.",

@@ -30,7 +30,7 @@
 
 .car-track:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px rgba(var(--ink-rgb), 0.4);}
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px color-mix(in srgb, var(--ink, #242424) 40%, transparent);}
 
 /* the slot holds WHERE on the ring and the card's own resting
    ANGLE, written per frame by the component — so it carries no

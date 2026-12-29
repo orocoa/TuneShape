@@ -87,41 +87,39 @@
     ],
     "meterStyle": "Bar",
     "colour": "Colour",
-    "capacity": 200,
-    "compactChat": 30.4,
+    "capacity": 256,
+    "compactChat": 38.9,
     "segments": [
       {
         "id": "sys",
         "name": "System",
-        "k": 4.2,
+        "k": 5.4,
         "colour": "#ec4f8c"
       },
       {
         "id": "tools",
         "name": "Tools",
-        "k": 12.8,
+        "k": 16.4,
         "colour": "#9a5cf6"
       },
       {
         "id": "files",
         "name": "Files",
-        "k": 46.1,
+        "k": 59,
         "colour": "#3d7ef5"
       },
       {
         "id": "chat",
         "name": "Chat",
-        "k": 108.6,
+        "k": 139,
         "colour": "#1db4cc"
       },
       {
         "id": "mem",
         "name": "Memory",
-        "k": 3.9,
+        "k": 5,
         "colour": "#2ccb7e"
       }
-    ],
-    "sound": true,
-    "volume": 0.35
+    ]
   }
 }

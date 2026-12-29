@@ -47,8 +47,6 @@
     "depth": 100,
     "float": 15,
     "sink": 50,
-    "settle": 50,
-    "sound": true,
-    "volume": 0.35
+    "settle": 50
   }
 }

@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-包含当前可见目录的 73 个动效。每项均包含默认配置、可运行入口与中英文说明，共享此目录内的公开渲染源码。
+TuneShape 当前有 75 个动效，此目录收录其中 73 个公开示例。每项均包含默认配置、可运行入口与中英文说明，共享此目录内的公开渲染源码。
 
 [在线编辑器](https://tuneshape.orocoa.com/)
 
@@ -61,15 +61,15 @@ pnpm build
 | particle-tide | [Particle Tide](examples/particle-tide/README.md) | [粒子海浪](examples/particle-tide/README.zh-CN.md) |
 | chromatic-button | [Chromatic Button](examples/chromatic-button/README.md) | [流彩按钮](examples/chromatic-button/README.zh-CN.md) |
 | liquid-glass-logo | [Liquid Glass Logo](examples/liquid-glass-logo/README.md) | [液态玻璃 Logo](examples/liquid-glass-logo/README.zh-CN.md) |
-| skiper-46 | [Next.js Gooey Menu](examples/skiper-46/README.md) | [黏连状态菜单](examples/skiper-46/README.zh-CN.md) |
+| skiper-46 | [Gooey Status Menu](examples/skiper-46/README.md) | [黏连状态菜单](examples/skiper-46/README.zh-CN.md) |
 | skiper-98 | [Vertical Tooltip Menu](examples/skiper-98/README.md) | [竖向裁切提示菜单](examples/skiper-98/README.zh-CN.md) |
-| skiper-92 | [Vercel Command Search](examples/skiper-92/README.md) | [变形命令搜索](examples/skiper-92/README.zh-CN.md) |
+| skiper-92 | [Morphing Command Search](examples/skiper-92/README.md) | [变形命令搜索](examples/skiper-92/README.zh-CN.md) |
 | skiper-91 | [Elastic Video Player](examples/skiper-91/README.md) | [弹性拖动视频播放器](examples/skiper-91/README.zh-CN.md) |
 | skiper-81 | [AI Multi Mode Input](examples/skiper-81/README.md) | [AI 多模式输入框](examples/skiper-81/README.zh-CN.md) |
 | skiper-83 | [Integration Mention Input](examples/skiper-83/README.md) | [集成提及输入框](examples/skiper-83/README.zh-CN.md) |
-| skiper-43 | [Vercel Tooltip](examples/skiper-43/README.md) | [Vercel 图标提示栏](examples/skiper-43/README.zh-CN.md) |
-| skiper-56 | [Devouring Details Sign In](examples/skiper-56/README.md) | [粒子消散输入](examples/skiper-56/README.zh-CN.md) |
-| skiper-30 | [Oliver Parallax](examples/skiper-30/README.md) | [多列视差画廊](examples/skiper-30/README.zh-CN.md) |
+| skiper-43 | [Icon Toolbar Tooltip](examples/skiper-43/README.md) | [图标提示栏](examples/skiper-43/README.zh-CN.md) |
+| skiper-56 | [Particle Dissolve Input](examples/skiper-56/README.md) | [粒子消散输入](examples/skiper-56/README.zh-CN.md) |
+| skiper-30 | [Multi-column Parallax Gallery](examples/skiper-30/README.md) | [多列视差画廊](examples/skiper-30/README.zh-CN.md) |
 | skiper-17 | [Rotating Scroll Stack](examples/skiper-17/README.md) | [旋转滚动叠卡](examples/skiper-17/README.zh-CN.md) |
 | skiper-16 | [Scaling Scroll Stack](examples/skiper-16/README.md) | [缩放滚动叠卡](examples/skiper-16/README.zh-CN.md) |
 | skiper-28 | [Perspective Text Scroll](examples/skiper-28/README.md) | [透视滚动文字](examples/skiper-28/README.zh-CN.md) |

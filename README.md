@@ -45,7 +45,7 @@ Export JSON before refreshing or leaving the page: effect parameters are kept fo
 
 Source update: [v1.2.0 release notes](docs/releases/v1.2.0.md) — 21 additional runnable examples, 73 matching configurations and bilingual guides, and native-interaction and eye-tracker demo fixes.
 
-**Rendering source for all 73 effects in the visible catalog is public.** Each includes a default configuration, runnable page, and English/Chinese documentation. [Run the examples](effects/README.md) · [Machine-readable catalog](effects/catalog.json) · [Effect guides](https://tuneshape.orocoa.com/en/effects/)
+**This repository includes the rendering source for 73 of the 75 effects in TuneShape.** Each includes a default configuration, runnable page, and English/Chinese documentation. [Run the examples](effects/README.md) · [Machine-readable catalog](effects/catalog.json) · [Effect guides](https://tuneshape.orocoa.com/en/effects/)
 
 ```sh
 git clone https://github.com/orocoa/TuneShape.git

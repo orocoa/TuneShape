@@ -122,7 +122,7 @@ export function Upload({
     return !!r && e.clientX > r.left && e.clientX < r.right && e.clientY > r.top && e.clientY < r.bottom;
   };
   const onDown = (f: F) => (e: React.PointerEvent<HTMLDivElement>) => {
-    bench.cue('glide',e.nativeEvent);
+
     if (inBox === f.id) return;
     try { e.currentTarget.setPointerCapture(e.pointerId); } catch {  }
     const k = e.currentTarget.getBoundingClientRect().width / e.currentTarget.offsetWidth || 1;
@@ -277,7 +277,7 @@ export function Upload({
                 if ((e.key === "Enter" || e.key === " ") && phase.kind === "idle" && inBox !== file.id) {
                   e.preventDefault();
                   if (file.size > MAX * 1e6) refuseIt();
-                  else send(file);bench.cue('tick',e.nativeEvent);
+                  else send(file);
                 }
               }}
             >

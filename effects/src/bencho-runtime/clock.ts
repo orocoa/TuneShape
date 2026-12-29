@@ -12,7 +12,7 @@ export function createBenchClock(initial:NativeEffectRuntime,onChange:(running:b
  const cancel=(handle:number)=>{queue.delete(handle);timers.delete(handle);if(!queue.size&&!timers.size&&activity<=time){cancelAnimationFrame(frame);frame=0;last=waitingLast=0}report()};
  const timer=(fn:()=>void,ms:number,repeat:boolean,durationIndependent=false)=>{const key=++id;timers.set(key,{fn,at:(durationIndependent?waitingTime:time)+ms,ms,repeat,durationIndependent});wake();return key};
  return {performance:{now:()=>time},request:(fn:FrameRequestCallback)=>{const key=++id;queue.set(key,fn);wake();return key},cancel,setInterval:(fn:()=>void,ms:number,options?:{durationIndependent?:boolean})=>timer(fn,ms,true,options?.durationIndependent),clearInterval:cancel,setTimeout:(fn:()=>void,ms:number)=>timer(fn,ms,false),
-  activity(ms=600){activity=time+ms;wake()},
+  activity(ms=600){activity=Math.max(activity,time+ms);wake()},
   update(next:NativeEffectRuntime){
    const activationChanged=next.enabled!==runtime.enabled||next.paused!==runtime.paused||next.reduced!==runtime.reduced,speedChanged=next.speed!==runtime.speed,durationChanged=next.durationMs!==runtime.durationMs;
    runtime=next;const available=allowed(),availabilityChanged=available!==observedAllowed;observedAllowed=available;

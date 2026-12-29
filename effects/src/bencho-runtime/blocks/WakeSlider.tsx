@@ -164,7 +164,7 @@ export function WakeSlider({
           s.speed = s.speed * memory + v * (1 - memory);
           s.lastX = e.clientX;
           s.lastT = now;
-          to(frac(e.clientX),s.speed);bench.cue('tick',e.nativeEvent);
+          to(frac(e.clientX),s.speed);
         }}
         onPointerUp={(e) => {
           if (st.current.pointerId !== e.pointerId) return;
@@ -182,7 +182,7 @@ export function WakeSlider({
           if (e.key === "End") next = 100;
           if (next === null) return;
           e.preventDefault();
-          to(clamp(next,0,100)/100,0);bench.cue('tick',e.nativeEvent);
+          to(clamp(next,0,100)/100,0);
         }}
       >
         {Array.from({ length: n }, (_, i) => (

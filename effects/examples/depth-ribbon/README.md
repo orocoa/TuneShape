@@ -40,7 +40,7 @@ Click or Enter moves the camera toward a card and shows the complete image at it
 
 ## Interaction
 
-Interaction on; mouse vertical drag, touch horizontal drag and optional wheel travel. Native vertical touch scrolling remains available. Hold the scene or Space to reveal the full path; drag while held to rotate it; release to return to riding. Manual travel takes over the camera; replay restores the selected tour.
+Drag vertically with a mouse or horizontally by touch. Scroll the wheel to travel. Hold the scene or Space to reveal the path. Release to return. Hover a card to pause travel. Vertical touch scrolls the page. Arrow keys move along the path.
 
 ## Motion notes 7
 

@@ -45,7 +45,7 @@ TuneShape，中文名「随形」，是面向设计师与开发者的 UI 动效�
 
 本次源码更新：[v1.2.0 更新说明](docs/releases/v1.2.0.md) — 新增 21 个可运行示例，补齐 73 项配置与双语说明，并同步原生交互和眼睛跟随演示修复。
 
-当前可见目录中的 **73 个动效渲染源码均已公开**，每项提供默认配置、可运行页面和中英文说明。[运行全部示例](effects/README.zh-CN.md) · [机器可读清单](effects/catalog.json) · [动效说明](https://tuneshape.orocoa.com/effects/)
+TuneShape 当前有 75 个动效，本仓库公开其中 **73 个动效的渲染源码**，每项提供默认配置、可运行页面和中英文说明。[运行全部示例](effects/README.zh-CN.md) · [机器可读清单](effects/catalog.json) · [动效说明](https://tuneshape.orocoa.com/effects/)
 
 ```sh
 git clone https://github.com/orocoa/TuneShape.git

@@ -558,7 +558,7 @@ export function Carousel({
     const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
     if (!d) return;
     e.preventDefault();
-    go(d);bench.cue('tick',e.nativeEvent);
+    go(d);
   };
 
   const r = clamp(corner, 0, 40);
@@ -576,7 +576,7 @@ export function Carousel({
         onKeyDown={key}
         onPointerDown={down}
         onPointerMove={move}
-        onPointerUp={e=>{up();bench.cue('glide',e.nativeEvent)}}
+        onPointerUp={()=>up()}
         onPointerCancel={up}
       >
         {bench.settings.images.map((item,i) => {const shot={name:item.id,src:item.src};return (

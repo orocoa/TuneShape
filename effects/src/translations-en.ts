@@ -3,7 +3,7 @@ export const english: Record<string, string> = {
  '中文使用霞鹜新晰黑，采用 IPA Font License 1.0。':'Chinese text uses LXGW Neo XiHei under IPA Font License 1.0.',
  '组件来源：Skiper UI ↗':'Component source: Skiper UI ↗',
  '第三方组件许可与署名 ↗':'Third-party component licenses and credits ↗',
- '多列视差画廊':'Oliver Parallax','旋转滚动叠卡':'Rotating Scroll Stack','缩放滚动叠卡':'Scaling Scroll Stack','透视滚动文字':'Perspective Text Scroll',
+ '多列视差画廊':'Multi-column Parallax Gallery','旋转滚动叠卡':'Rotating Scroll Stack','缩放滚动叠卡':'Scaling Scroll Stack','透视滚动文字':'Perspective Text Scroll',
 
  '弹性上传框':'Upload Dropzone','滑动确认':'Slide to Confirm','等面积裁切':'Aspect Ratio','流动创建菜单':'Create Menu','眼睛跟随':'Eye Tracker','上下文计量':'Context Meter',
  '内容与素材':'Content and assets',

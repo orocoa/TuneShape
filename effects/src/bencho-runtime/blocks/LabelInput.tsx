@@ -161,7 +161,7 @@ export function LabelInput({
           autoCapitalize="off"
           value={value}
           onChange={(e) => setValue(e.target.value)}
-          onFocus={e=>{setFocused(true);setDemoFocus(false);bench.clock.activity(700);bench.cue('wisp',e.nativeEvent)}}
+          onFocus={()=>{setFocused(true);setDemoFocus(false);bench.clock.activity(700);}}
           onBlur={() => {setFocused(false);setDemoFocus(false)}}
           autoComplete="off"
           spellCheck={false}
@@ -188,7 +188,7 @@ export function LabelInput({
             /* keep focus in the field: the eye is a toggle on
                what you are typing, not somewhere to go */
             onPointerDown={(e) => e.preventDefault()}
-            onClick={e=>{reveal();bench.cue('hush',e.nativeEvent)}}
+            onClick={()=>{reveal();}}
             aria-label={show ? "Hide password" : "Show password"}
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>

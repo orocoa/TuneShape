@@ -99,7 +99,7 @@ const DELAY = OWNERS[0].map((o, i) => (o !== OWNERS[1][i] ? 1 + Math.round(((i -
       {}
       <div className="ctx-head">
         <span className="ctx-title">Context</span>
-        <button type="button" className="ctx-act" disabled={!KINDS.some(c=>c.id==='chat')} data-quiet={compact || undefined} onClick={e=>{interrupt();setMoved(true);setCompact(v=>!v);bench.cue('hush',e.nativeEvent);bench.activity(850)}}>
+        <button type="button" className="ctx-act" disabled={!KINDS.some(c=>c.id==='chat')} data-quiet={compact || undefined} onClick={()=>{interrupt();setMoved(true);setCompact(v=>!v);bench.activity(850)}}>
           {compact ? "Undo" : "Compact"}
         </button>
       </div>

@@ -138,7 +138,7 @@ export function Watcher({
     const t = { x: 0, y: 0, vx: 0, vy: 0, tx: 0, ty: 0 };
     let raf = 0;
     let prev = 0;
-    let blink = 0;
+    let blink = -Infinity;
     let nextBlink = performance.now() + 2200;
     let demonstrating = false, demoStarted = 0;
     const draw = (now: number) => {
@@ -194,6 +194,7 @@ export function Watcher({
         const phase = (now - demoStarted) / 900;
         t.tx = Math.cos(phase) * 0.55;
         t.ty = Math.sin(phase * 0.8) * 0.3;
+        if(now-demoStarted>=4800){demonstrating=false;el.dataset.gazeDemo='false';t.tx=t.ty=0;}
       }
       if (still) {
         t.x = t.tx;
@@ -312,14 +313,14 @@ export function Watcher({
       className="eyt"
       ref={box}
       style={{ "--eyt-size": `${s}px` } as React.CSSProperties}
-      role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();void poke();bench.cue('bump',e.nativeEvent)}}}
+      role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();void poke();}}}
       aria-label="Eyes follow your pointer; press to speak"
     >
       <svg
         className="eyt-ball"
         viewBox="0 0 100 100"
         data-poke={idle ? undefined : true}
-        onClick={e=>{void poke();bench.cue('bump',e.nativeEvent)}}
+        onClick={()=>{void poke();}}
       >
         <defs>
           <clipPath id={clip}>

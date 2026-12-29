@@ -16,7 +16,7 @@
   "interruption": "retarget",
   "tracks": [],
   "skiper": {
-    "name": "Next.js",
+    "name": "Studio",
     "version": "v13.4.8",
     "errorLabel": "Errors",
     "errors": "3",

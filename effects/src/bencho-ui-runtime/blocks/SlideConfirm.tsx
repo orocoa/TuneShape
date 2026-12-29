@@ -108,7 +108,7 @@ export function SlideConfirm({
     }, HOLD);
   };
   const down = (e: React.PointerEvent) => {
-    bench.cue('glide',e.nativeEvent);x.stop();anchor.stop();
+    x.stop();anchor.stop();
     if (done) return;
     e.stopPropagation();
     grip.current = { id: e.pointerId, grab: null, moved: false };
@@ -163,7 +163,7 @@ export function SlideConfirm({
         <motion.button
           type="button"
           className="sld-grip" ref={gripEl} role="slider" aria-valuemin={0} aria-valuemax={100}
-          onKeyDown={(e:React.KeyboardEvent<HTMLElement>)=>{if(!['ArrowRight','ArrowUp','ArrowLeft','ArrowDown','Home','End','Enter',' ','Escape'].includes(e.key))return;e.preventDefault();e.stopPropagation();bench.cue('tick',e.nativeEvent);if(e.key==='Home'||e.key==='Escape'){settle();return}if(done)return;x.stop();if(e.key==='End')x.set(TRAVEL);else if(e.key==='Enter'||e.key===' '){if(x.get()>=mark)finish()}else x.set(clamp(x.get()+(['ArrowRight','ArrowUp'].includes(e.key)?1:-1)*TRAVEL*(e.shiftKey?.01:.1),0,TRAVEL))}}
+          onKeyDown={(e:React.KeyboardEvent<HTMLElement>)=>{if(!['ArrowRight','ArrowUp','ArrowLeft','ArrowDown','Home','End','Enter',' ','Escape'].includes(e.key))return;e.preventDefault();e.stopPropagation();if(e.key==='Home'||e.key==='Escape'){settle();return}if(done)return;x.stop();if(e.key==='End')x.set(TRAVEL);else if(e.key==='Enter'||e.key===' '){if(x.get()>=mark)finish()}else x.set(clamp(x.get()+(['ArrowRight','ArrowUp'].includes(e.key)?1:-1)*TRAVEL*(e.shiftKey?.01:.1),0,TRAVEL))}}
           onPointerEnter={() => setHot(true)}
           onPointerLeave={() => setHot(false)}
           style={{

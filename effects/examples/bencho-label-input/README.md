@@ -20,7 +20,7 @@ Edit `config.json` to adjust the configuration. Use Play / Pause / Replay to che
 
 ## States and motion
 
-An empty field labelled “Email”. Input and passwords are temporary and never saved.
+An empty Email field labelled “Email” with 20px corners. Input is temporary. Background #f1f1f1. Ink #242424.
 
 ## Interaction
 
@@ -36,15 +36,11 @@ Hover, focus or mobile Preview demonstrates the catalog. Leaving and blurring, o
 
 ## Repeated input and interruption
 
-Manual input cancels pending demonstrations. Pause freezes current clocks and resume continues them. Disable releases old gestures and audio; destroy removes frames, timers, listeners and audio nodes.
+Manual input cancels pending demonstrations. Pause freezes current clocks and resume continues them. Disable releases old gestures; destroy removes frames, timers and listeners.
 
 ## Reduced motion
 
 Reduced motion disables automatic demonstrations and floating. Manual choice, dragging, keyboard and real input remain available with immediate results.
-
-## Motion notes 7
-
-Interaction sound on, volume 35%. MIT Bencho synthesis is unlocked only by real input. Auto demonstrations, imports and page load stay silent. Slider cues are rate limited; pause, mute, background and destroy stop audio.
 
 ## Source, configuration, and license
 

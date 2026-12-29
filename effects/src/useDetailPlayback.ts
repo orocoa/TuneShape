@@ -1,4 +1,4 @@
-import {useCallback,useEffect,useLayoutEffect,useRef,useState} from 'react';
+import {useCallback,useEffect,useLayoutEffect,useReducer,useRef} from 'react';
 
 export type PreviewCommand={seq:number;active:boolean;restart?:boolean;demo?:boolean};
 export type PlaybackControl={speed:number;pause:()=>void;play:()=>void;stop:()=>void;state?:string;animations?:{state?:string}[]};
@@ -36,19 +36,56 @@ export function usePreviewClock<C extends PlaybackControl>(controls:{current:C[]
  return {register,clear,forget};
 }
 
-/** Both comparison sides finish independently; the toolbar stays active until both return. */
-export function useDetailPlayback(identity:string,autoPlay=false){
- const sequence=useRef(0);
- const [session,setSession]=useState({identity,seq:0,paused:false,running:{} as Record<string,boolean>});
- useEffect(()=>{setSession({identity,seq:autoPlay?++sequence.current:0,paused:false,running:autoPlay?{before:true,after:true}:{}})},[identity,autoPlay]);
- const report=useCallback((side:string,running:boolean)=>setSession(previous=>{
-  if(previous.identity!==identity||previous.running[side]===running)return previous;
-  return {...previous,running:{...previous.running,[side]:running}};
- }),[identity]);
- const toggle=()=>setSession(previous=>{
-  if(previous.identity===identity&&(previous.paused||Object.values(previous.running).some(Boolean)))return {...previous,paused:!previous.paused};
-  return {identity,seq:++sequence.current,paused:false,running:{before:true,after:true}};
- });
- const current=session.identity===identity?session:{seq:0,paused:false,running:{}};
- return {command:{seq:current.seq,active:current.seq>0,restart:true,demo:current.seq>0} satisfies PreviewCommand,paused:current.paused,playing:!current.paused&&Object.values(current.running).some(Boolean),report,toggle};
+type DetailSession={identity:string;compare:boolean;seq:number;beforeSeq:number;paused:boolean;before:boolean;after:boolean};
+type DetailAction=
+ | {type:'reset';identity:string;autoPlay:boolean}
+ | {type:'compare';compare:boolean}
+ | {type:'report';identity:string;side:string;running:boolean}
+ | {type:'toggle'};
+
+/** Only mounted previews can keep the toolbar active. A comparison change
+ * leaves the adjusted preview's command and playback position untouched. */
+export function detailPlaybackReducer(state:DetailSession,action:DetailAction):DetailSession{
+ switch(action.type){
+  case 'reset':{
+   const seq=action.autoPlay?state.seq+1:0;
+   return {identity:action.identity,compare:state.compare,seq,beforeSeq:state.compare?seq:0,paused:false,
+    before:state.compare&&action.autoPlay,after:action.autoPlay};
+  }
+  case 'compare':
+   if(state.compare===action.compare)return state;
+   // A remounted preset may join an active demo, but must not repeat an
+   // already completed one. Keep the command stable when either side ends.
+   return {...state,compare:action.compare,before:false,paused:state.paused&&state.after,
+    beforeSeq:action.compare&&state.after?state.seq:0};
+  case 'report':{
+   const {identity,side,running}=action;
+   if(identity!==state.identity||(side!=='after'&&!(side==='before'&&state.compare))||state[side]===running)return state;
+   // Native engines report false when paused as well as when finished.
+   // Keep ownership of a paused side when the comparison is toggled.
+   if (state.paused && !running) return state;
+   return {...state,[side]:running};
+  }
+  case 'toggle':
+   if(state.paused||state.before||state.after)return {...state,paused:!state.paused};
+   return {...state,seq:state.seq+1,beforeSeq:state.compare?state.seq+1:0,before:state.compare,after:true};
+ }
+}
+
+function previewCommand(seq:number):PreviewCommand{
+ return {seq,active:seq>0,restart:true,demo:seq>0};
+}
+
+export function useDetailPlayback(identity:string,autoPlay=false,compare=true){
+ const idle={identity,compare,seq:0,beforeSeq:0,paused:false,before:false,after:false};
+ const [session,dispatch]=useReducer(detailPlaybackReducer,idle);
+ // Reconcile before rendering the children. A newly mounted before preview
+ // can report from its layout effect, before the parent's effects run.
+ if(session.compare!==compare)dispatch({type:'compare',compare});
+ useEffect(()=>dispatch({type:'reset',identity,autoPlay}),[identity,autoPlay]);
+ const report=useCallback((side:string,running:boolean)=>dispatch({type:'report',identity,side,running}),[identity]);
+ const toggle=useCallback(()=>dispatch({type:'toggle'}),[]);
+ const current=session.identity===identity?session:idle;
+ return {command:previewCommand(current.seq),beforeCommand:previewCommand(current.beforeSeq),
+  paused:current.paused,playing:!current.paused&&(current.before||current.after),report,toggle};
 }

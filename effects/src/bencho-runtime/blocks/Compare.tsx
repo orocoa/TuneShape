@@ -127,7 +127,7 @@ export function Compare({
         d.v = (v - d.last) / Math.max(1, now - d.t);
         d.t = now;
         d.last = v;
-        place(v);bench.cue('wisp',e.nativeEvent);
+        place(v);
       }}
       onPointerUp={(e) => {
         const d = drag.current;
@@ -141,8 +141,8 @@ export function Compare({
       }}
       onPointerCancel={() => { drag.current = null; setHeld(false); }}
       onKeyDown={(e) => {
-        if (e.key === "ArrowLeft") { e.preventDefault(); glide(clamp((target.current ?? cur.current) - 0.1, 0, 1)); bench.cue('wisp',e.nativeEvent); }
-        if (e.key === "ArrowRight") { e.preventDefault(); glide(clamp((target.current ?? cur.current) + 0.1, 0, 1)); bench.cue('wisp',e.nativeEvent); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); glide(clamp((target.current ?? cur.current) - 0.1, 0, 1));  }
+        if (e.key === "ArrowRight") { e.preventDefault(); glide(clamp((target.current ?? cur.current) + 0.1, 0, 1));  }
       }}
     >
       {/* the edit underneath, drifting a little with the line */}

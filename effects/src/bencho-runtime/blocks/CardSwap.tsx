@@ -139,8 +139,8 @@ export function CardSwap({
                 zIndex: CARDS.length - k,
                 ["--t" as string]: slot(k),
               }}
-              role="button" tabIndex={front?0:-1} aria-label={c.title} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();swap();bench.cue('bump',e.nativeEvent)}}}
-              onPointerDown={(e) => {if(front)bench.cue('bump',e.nativeEvent);grab(e,c.id,front)}}
+              role="button" tabIndex={front?0:-1} aria-label={c.title} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();swap();}}}
+              onPointerDown={(e) => {grab(e,c.id,front)}}
             >
               <img className="csw-photo" src={c.src} alt="" draggable={false} />
               <div className="csw-tag">{c.title}</div>

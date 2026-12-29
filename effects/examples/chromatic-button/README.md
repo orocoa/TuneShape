@@ -36,7 +36,7 @@ Corner radius (borderRadius) 50%; Feather (feather) 100; Applied projection angl
 
 ## Motion notes 5
 
-Entrance blur-up, base duration 700 ms, speed 1×. Blur + rise takes 700ms with 10px blur and 20px rise. Zoom takes 600ms from 65% to 100%. Delay 0ms. Inactive entrance parameters are retained but not rendered.
+No entrance animation.
 
 ## Motion notes 6
 

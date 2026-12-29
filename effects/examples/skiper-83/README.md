@@ -24,7 +24,7 @@ Type @yt, @google or @notion to reveal the matching integration cards; Enter/the
 
 ## Motion notes 2
 
-Placeholder: "Say Something..."；Input width: 512；Input font size: 24；Input radius: 29；Canvas background: "#f1f1f1"；Input background: "#f5f4f3"；Text color: "#121212"；Send button background: "#ffffff"；Wave pink: "#fc2ba3"；Wave orange: "#fc6d35"；Wave yellow: "#f9c83d"；Wave end color: "#c2d6e1"；Play sound on manual send: true；Demonstration text: "tuneshape"
+Placeholder: "Say Something..."；Input width: 512；Input font size: 24；Input radius: 29；Canvas background: "#f1f1f1"；Input background: "#f5f4f3"；Text color: "#121212"；Send button background: "#ffffff"；Wave pink: "#fc2ba3"；Wave orange: "#fc6d35"；Wave yellow: "#f9c83d"；Wave end color: "#c2d6e1"；Demonstration text: "tuneshape"
 
 ## States and motion
 

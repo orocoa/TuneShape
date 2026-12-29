@@ -1,4 +1,4 @@
-# Devouring Details Sign In · 粒子消散输入
+# Particle Dissolve Input · 粒子消散输入
 
 **English** · [简体中文](README.zh-CN.md)
 

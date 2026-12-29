@@ -40,7 +40,7 @@ export function Aspect({
       : 0;
     if (!d) return;
     e.preventDefault();
-    pick((at + d + SHAPES.length) % SHAPES.length, true);bench.cue('tick',e.nativeEvent);bench.activity(ms);
+    pick((at + d + SHAPES.length) % SHAPES.length, true);bench.activity(ms);
   };
   const interrupt=()=>{demos.current.forEach(clock.clearInterval);demos.current=[]};
   bench.actions={demonstrate(){interrupt();setAt(0);demos.current=[clock.setTimeout(()=>setAt(2),900),clock.setTimeout(()=>setAt(1),1800)];bench.activity(2500)},settle(){interrupt();setAt(['land','square','tall'].indexOf(bench.settings.ratio))},interrupt,getState:()=>({ratio:shape.id,width:shape.w,height:shape.h,area:shape.w*shape.h})};
@@ -80,7 +80,7 @@ export function Aspect({
               aria-checked={i === at}
               aria-label={s.label}
               tabIndex={i === at ? 0 : -1}
-              onClick={e=>{interrupt();pick(i);bench.cue('glide',e.nativeEvent);bench.activity(ms)}}
+              onClick={()=>{interrupt();pick(i);bench.activity(ms)}}
             >
               <svg width={18} height={18} viewBox="0 0 18 18" aria-hidden="true">
                 <rect

@@ -24,7 +24,7 @@ Click the video to play/pause. Drag the scrubber, use arrows for five-second ste
 
 ## Motion notes 2
 
-Video URL / data URI: "/video/skiper-91.mp4"；Poster URL (optional): ""；Video height: 500；Video corner radius: 32；Panel corner radius: 50；Scrubber width: 400；Progress bar thickness: 6；Edge stretch distance: 24；Canvas background: "#f1f1f1"；Panel color: "#f1f1f1"；Track color: "#f5f5f5"；Progress color: "#404040"；Hover marker color: "#f97316"；Show playback time: true；Start muted: true；Volume: 0.8；Loop video: false
+Video URL / data URI: "/video/skiper-91.mp4"；Poster URL (optional): ""；Video height: 500；Video corner radius: 32；Panel corner radius: 50；Scrubber width: 400；Progress bar thickness: 6；Edge stretch distance: 24；Canvas background: "#f1f1f1"；Panel color: "#f1f1f1"；Track color: "#f5f5f5"；Progress color: "#404040"；Hover marker color: "#f97316"；Show playback time: true；Start muted: true；Loop video: false
 
 ## States and motion
 

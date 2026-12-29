@@ -96,7 +96,7 @@ export function Create({ corner = CRT_CORNER }: { corner?: number } = {}) {
           transition={LIQUID_STILL}
         />
       </div>
-      <button className="crt-pill" onClick={e=>{manualOpen.current=true;bench.cue('bump',e.nativeEvent);press()}} aria-haspopup="menu" aria-expanded={open}>
+      <button className="crt-pill" onClick={()=>{manualOpen.current=true;press()}} aria-haspopup="menu" aria-expanded={open}>
         <span className="crt-glyph" aria-hidden="true">
           <Plus size={16} strokeWidth={2} />
         </span>
@@ -114,7 +114,7 @@ export function Create({ corner = CRT_CORNER }: { corner?: number } = {}) {
               style={{ transitionDelay: open ? `${30 + i * 22}ms` : "0ms" }}
             >
               <button
-                role="menuitem" onClick={e=>{selected.current=it.id;bench.cue('tick',e.nativeEvent);shut(true)}}
+                role="menuitem" onClick={()=>{selected.current=it.id;shut(true)}}
               >
                 <it.icon size={16} strokeWidth={2} />
                 {it.label}

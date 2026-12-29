@@ -1,4 +1,4 @@
-# Next.js Gooey Menu · 黏连状态菜单
+# Gooey Status Menu · 黏连状态菜单
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -24,7 +24,7 @@ Hover/focus the circular button, click to toggle and press Escape to close. Edit
 
 ## Motion notes 2
 
-Framework: "Next.js"；Version: "v13.4.8"；Error label: "Errors"；Error count: "3"；Route label: "Route"；Route value: "Static"；Button diameter: 40；Panel width: 200；Goo blur: 4.4；Expansion distance: 50；Background: "#f1f1f1"；Menu color: "#e5e5e5"；Text color: "#303030"；Error color: "#b91c1c"
+Framework: "Studio"；Version: "v13.4.8"；Error label: "Errors"；Error count: "3"；Route label: "Route"；Route value: "Static"；Button diameter: 40；Panel width: 200；Goo blur: 4.4；Expansion distance: 50；Background: "#f1f1f1"；Menu color: "#e5e5e5"；Text color: "#303030"；Error color: "#b91c1c"
 
 ## States and motion
 

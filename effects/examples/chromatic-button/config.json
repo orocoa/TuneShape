@@ -18,7 +18,7 @@
   "chromaticButton": {
     "example": "message",
     "hoverEffect": "brighten",
-    "entrance": "blur-up",
+    "entrance": "none",
     "colorMode": "spectrum",
     "color": "#b126ff",
     "color2": "#ff177c",

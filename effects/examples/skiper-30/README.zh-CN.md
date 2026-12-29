@@ -1,4 +1,4 @@
-# 多列视差画廊 · Oliver Parallax
+# 多列视差画廊 · Multi-column Parallax Gallery
 
 [English](README.md) · **简体中文**
 
@@ -24,7 +24,7 @@ pnpm dev --open /examples/skiper-30/
 
 ## 参数与内容
 
-画廊模式: "canvas"；画布缩放: 1.25；图片宽高比: 1；平移灵敏度: 1；拖拽惯性: 0.7；列间错位: 0.35；图片（每行一个地址）: [长内容见控件，4056 characters]；图片说明（逐行对应）: "Shape 1\nShape 2\nShape 3\nShape 4\nShape 5\nShape 6\nShape 7\nShape 8\nShape 9"；图片裁切: "natural"；列数: 4；画廊高度倍数: 1.75；图片间距: 2；视差幅度: 1；图片圆角: 0；滚动跟随延迟: 0.15；初始滚动位置: 0；背景色: "#f1f1f1"
+画廊模式: "canvas"；画布缩放: 1.25；图片宽高比: 1；平移灵敏度: 1；拖拽惯性: 0.7；列间错位: 0.35；图片（每行一个地址）: [长内容见控件，4056 characters]；图片说明（逐行对应）: "Shape 1\nShape 2\nShape 3\nShape 4\nShape 5\nShape 6\nShape 7\nShape 8\nShape 9"；图片裁切: "natural"；列数: 4；图片间距: 2；视差幅度: 1；图片圆角: 0；滚动跟随延迟: 0.15；背景色: "#f1f1f1"
 
 ## 起点与终点
 

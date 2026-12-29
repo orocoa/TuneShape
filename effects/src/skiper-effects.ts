@@ -1,3 +1,4 @@
+import {omitRetiredFields} from './settings-migration';
 import {skiperGroupE,createSkiperE,skiperEEngineCode} from './skiper-group-e';
 import {validateScrollSkiper} from './skiper-scroll-settings';
 import {skiperGroupA,createSkiperA,skiperAEngineCode} from './skiper-group-a';
@@ -14,6 +15,7 @@ export function createSkiperEffect(host:HTMLElement,id:string,settings:SkiperSet
 export function skiperEngineSource(id:string){const group=skiperGroup(id),name='createSkiper'+group.toUpperCase(),code=({a:skiperAEngineCode,b:skiperBEngineCode,c:skiperCEngineCode,d:skiperDEngineCode,e:skiperEEngineCode})[group];return {name,code:withSkiperFontSource(name,code)}}
 export function validateSkiper(id:string,value:unknown):SkiperSettings{
  const d=skiperMap[id];if(!d||!value||typeof value!=='object'||Object.getPrototypeOf(value)!==Object.prototype)throw Error('Skiper 组件设置无效。');
+ if(id==='skiper-82'||id==='skiper-83')value=omitRetiredFields(value,{soundEnabled:value=>typeof value==='boolean'});
  let v=value as SkiperSettings;const keys=Object.keys(d.defaults);
  const canvasKeys=['mode','canvasScale','canvasAspect','dragSensitivity','momentum','stagger'],legacyCanvasKeys=keys.filter(k=>!canvasKeys.includes(k));
  if(id==='skiper-30'&&canvasKeys.every(k=>!Object.hasOwn(v,k))&&Reflect.ownKeys(v).length===legacyCanvasKeys.length&&legacyCanvasKeys.every(k=>Object.hasOwn(Object.getOwnPropertyDescriptor(v,k)??{},'value'))){v=Object.fromEntries(keys.map(k=>[k,canvasKeys.includes(k)?k==='mode'?'scroll':d.defaults[k]:Object.getOwnPropertyDescriptor(v,k)!.value]))}

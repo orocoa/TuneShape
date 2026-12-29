@@ -36,7 +36,7 @@ pnpm dev --open /examples/chromatic-button/
 
 ## 时序
 
-入场 blur-up，基准 700 ms，倍速 1×；模糊上升时长 700ms，模糊 10px、上升 20px；缩放入场 600ms，从 65% 到 100%；延迟 0ms。无入场时相关参数不参与绘制。
+无入场动画。
 
 ## 进入与退出
 

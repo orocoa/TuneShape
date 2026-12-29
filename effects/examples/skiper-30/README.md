@@ -1,4 +1,4 @@
-# Oliver Parallax · 多列视差画廊
+# Multi-column Parallax Gallery · 多列视差画廊
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -24,7 +24,7 @@ The default infinite canvas supports dragging, touch, wheel and arrow-key pannin
 
 ## Motion notes 2
 
-Gallery mode: "canvas"；Canvas scale: 1.25；Tile aspect ratio: 1；Pan sensitivity: 1；Drag momentum: 0.7；Column stagger: 0.35；Images (one URL per line): [long content; see controls, 4056 characters]；Image descriptions (matching lines): "Shape 1\nShape 2\nShape 3\nShape 4\nShape 5\nShape 6\nShape 7\nShape 8\nShape 9"；Image fit: "natural"；Columns: 4；Gallery height: 1.75；Image gap: 2；Parallax strength: 1；Image corner: 0；Scroll smoothing: 0.15；Initial scroll position: 0；Background: "#f1f1f1"
+Gallery mode: "canvas"；Canvas scale: 1.25；Tile aspect ratio: 1；Pan sensitivity: 1；Drag momentum: 0.7；Column stagger: 0.35；Images (one URL per line): [long content; see controls, 4056 characters]；Image descriptions (matching lines): "Shape 1\nShape 2\nShape 3\nShape 4\nShape 5\nShape 6\nShape 7\nShape 8\nShape 9"；Image fit: "natural"；Columns: 4；Image gap: 2；Parallax strength: 1；Image corner: 0；Scroll smoothing: 0.15；Background: "#f1f1f1"
 
 ## States and motion
 
